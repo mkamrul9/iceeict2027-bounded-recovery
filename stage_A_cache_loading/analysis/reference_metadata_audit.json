@@ -1,0 +1,357 @@
+{
+  "adaptivepush": {
+    "title": [
+      "Adaptive push-pull"
+    ],
+    "author": [
+      {
+        "given": "Pavan",
+        "family": "Deolasee",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Computer Science and Engineering., Indian Institute of Technology, Bombay, Mumbai, India 400076"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Amol",
+        "family": "Katkar",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Computer Science and Engineering., Indian Institute of Technology Bombay, Mumbai, India 400076"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ankur",
+        "family": "Panchbudhe",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Computer Science and Engineering., Indian Institute of Technology Bombay, Mumbai, India 400076"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Krithi",
+        "family": "Ramamritham",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Computer Science, University of Massachusetts, Amherst, MA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Prashant",
+        "family": "Shenoy",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Computer Science, University of Massachusetts, Amherst, MA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Proceedings of the 10th international conference on World Wide Web"
+    ],
+    "volume": null,
+    "issue": null,
+    "page": "265-274",
+    "DOI": "10.1145/371920.372066",
+    "published": {
+      "date-parts": [
+        [
+          2001,
+          4
+        ]
+      ]
+    }
+  },
+  "serverdriven": {
+    "title": [
+      "Engineering server-driven consistency for large scale dynamic Web services"
+    ],
+    "author": [
+      {
+        "given": "Jian",
+        "family": "Yin",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Computer Sciences, University of Texas at Austin, yin, lorenzo"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Lorenzo",
+        "family": "Alvisi",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Computer Sciences, University of Texas at Austin, yin, lorenzo"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Mike",
+        "family": "Dahlin",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Computer Sciences, University of Texas at Austin, yin, lorenzo"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Arun",
+        "family": "Iyengar",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "IBM T.J. Watson Research Center, P.O. Box 704, Yorktown Heights, NY"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Proceedings of the 10th international conference on World Wide Web"
+    ],
+    "volume": null,
+    "issue": null,
+    "page": "45-57",
+    "DOI": "10.1145/371920.371935",
+    "published": {
+      "date-parts": [
+        [
+          2001,
+          4
+        ]
+      ]
+    }
+  },
+  "adaptiveleases": {
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  "leases": {
+    "title": [
+      "Leases: an efficient fault-tolerant mechanism for distributed file cache consistency"
+    ],
+    "author": [
+      {
+        "given": "C.",
+        "family": "Gray",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Computer Science Department, Stanford University"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "D.",
+        "family": "Cheriton",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Computer Science Department, Stanford University"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Proceedings of the twelfth ACM symposium on Operating systems principles"
+    ],
+    "volume": null,
+    "issue": null,
+    "page": "202-210",
+    "DOI": "10.1145/74850.74870",
+    "published": {
+      "date-parts": [
+        [
+          1989,
+          11
+        ]
+      ]
+    }
+  },
+  "caoconsistency": {
+    "title": [
+      "Maintaining strong cache consistency in the World-Wide Web"
+    ],
+    "author": [
+      {
+        "family": "Chenjie Liu",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "family": "Pei Cao",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Proceedings of 17th International Conference on Distributed Computing Systems"
+    ],
+    "volume": null,
+    "issue": null,
+    "page": "12-21",
+    "DOI": "10.1109/icdcs.1997.597804",
+    "published": null
+  },
+  "georges": {
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  "linearizability": {
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  "deltacrdt": {
+    "title": [
+      "Delta state replicated data types"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-7000-0485",
+        "authenticated-orcid": false,
+        "given": "Paulo S\u00e9rgio",
+        "family": "Almeida",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-4898-9394",
+        "authenticated-orcid": false,
+        "given": "Ali",
+        "family": "Shoker",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-3933-6850",
+        "authenticated-orcid": false,
+        "given": "Carlos",
+        "family": "Baquero",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Journal of Parallel and Distributed Computing"
+    ],
+    "volume": "111",
+    "issue": null,
+    "page": "162-173",
+    "DOI": "10.1016/j.jpdc.2017.08.003",
+    "published": {
+      "date-parts": [
+        [
+          2018,
+          1
+        ]
+      ]
+    }
+  },
+  "fraser": {
+    "error": "HTTP Error 429: Too Many Requests"
+  }
+}

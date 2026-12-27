@@ -1,0 +1,1427 @@
+{
+  "trials": 150,
+  "measurement_mutations": 12000,
+  "measured_client_observations": 536000,
+  "environment": {
+    "node": "v24.11.1",
+    "platform": "win32",
+    "release": "10.0.26200",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 5 7430U with Radeon Graphics         ",
+    "logicalCpus": 12,
+    "totalMemoryGiB": 13.841178894042969
+  },
+  "sqliteVersion": "3.50.4",
+  "groups": {
+    "DELTA_PUSH|10|10|1|5": {
+      "config": {
+        "mode": "DELTA_PUSH",
+        "n": 10,
+        "sizeKiB": 10,
+        "activeFraction": 1,
+        "originDelayMs": 5
+      },
+      "statistics": {
+        "latency_mean_ms": {
+          "mean": 0.203784525,
+          "sd": 0.06901612299115102,
+          "ci95_halfwidth": 0.08569483521371547,
+          "n": 5
+        },
+        "latency_p95_ms": {
+          "mean": 0.38138,
+          "sd": 0.18365778502421293,
+          "ci95_halfwidth": 0.22804125965441205,
+          "n": 5
+        },
+        "origin_reads_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "application_bytes_per_mutation": {
+          "mean": 921.75,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "websocket_payload_bytes_per_mutation": {
+          "mean": 921.75,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "coalesced_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        }
+      }
+    },
+    "PULL_CACHE|100|50|1|0": {
+      "config": {
+        "mode": "PULL_CACHE",
+        "n": 100,
+        "sizeKiB": 50,
+        "activeFraction": 1,
+        "originDelayMs": 0
+      },
+      "statistics": {
+        "latency_mean_ms": {
+          "mean": 15.1246283925,
+          "sd": 1.3495849970721663,
+          "ci95_halfwidth": 1.6757311033804445,
+          "n": 5
+        },
+        "latency_p95_ms": {
+          "mean": 23.70832,
+          "sd": 1.9786677113654032,
+          "ci95_halfwidth": 2.4568404616106627,
+          "n": 5
+        },
+        "origin_reads_per_mutation": {
+          "mean": 1,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "application_bytes_per_mutation": {
+          "mean": 5125800,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "websocket_payload_bytes_per_mutation": {
+          "mean": 5700,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "coalesced_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        }
+      }
+    },
+    "PULL_VERSIONED|50|50|1|5": {
+      "config": {
+        "mode": "PULL_VERSIONED",
+        "n": 50,
+        "sizeKiB": 50,
+        "activeFraction": 1,
+        "originDelayMs": 5
+      },
+      "statistics": {
+        "latency_mean_ms": {
+          "mean": 20.359221895,
+          "sd": 1.7962595553082081,
+          "ci95_halfwidth": 2.2303508212557093,
+          "n": 5
+        },
+        "latency_p95_ms": {
+          "mean": 29.57532,
+          "sd": 3.8345748730465554,
+          "ci95_halfwidth": 4.761253568278686,
+          "n": 5
+        },
+        "origin_reads_per_mutation": {
+          "mean": 50,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "application_bytes_per_mutation": {
+          "mean": 2562900,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "websocket_payload_bytes_per_mutation": {
+          "mean": 2850,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "coalesced_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        }
+      }
+    },
+    "FULL_PUSH|100|50|0.1|5": {
+      "config": {
+        "mode": "FULL_PUSH",
+        "n": 100,
+        "sizeKiB": 50,
+        "activeFraction": 0.1,
+        "originDelayMs": 5
+      },
+      "statistics": {
+        "latency_mean_ms": {
+          "mean": 0.710215175,
+          "sd": 0.032179780708301554,
+          "ci95_halfwidth": 0.03995647517559014,
+          "n": 5
+        },
+        "latency_p95_ms": {
+          "mean": 1.1510799999999999,
+          "sd": 0.036670519494547686,
+          "ci95_halfwidth": 0.045532463851809236,
+          "n": 5
+        },
+        "origin_reads_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "application_bytes_per_mutation": {
+          "mean": 5126500,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "websocket_payload_bytes_per_mutation": {
+          "mean": 5126500,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "coalesced_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        }
+      }
+    },
+    "PULL_CACHE|100|50|1|5": {
+      "config": {
+        "mode": "PULL_CACHE",
+        "n": 100,
+        "sizeKiB": 50,
+        "activeFraction": 1,
+        "originDelayMs": 5
+      },
+      "statistics": {
+        "latency_mean_ms": {
+          "mean": 20.634795869999998,
+          "sd": 1.0581245704834887,
+          "ci95_halfwidth": 1.3138351847841716,
+          "n": 5
+        },
+        "latency_p95_ms": {
+          "mean": 35.00042,
+          "sd": 3.2137882424017916,
+          "ci95_halfwidth": 3.9904451584408642,
+          "n": 5
+        },
+        "origin_reads_per_mutation": {
+          "mean": 84.25,
+          "sd": 4.272788170504126,
+          "ci95_halfwidth": 5.305367243265909,
+          "n": 5
+        },
+        "application_bytes_per_mutation": {
+          "mean": 5125800,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "websocket_payload_bytes_per_mutation": {
+          "mean": 5700,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "coalesced_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        }
+      }
+    },
+    "PULL_SINGLEFLIGHT|10|50|1|5": {
+      "config": {
+        "mode": "PULL_SINGLEFLIGHT",
+        "n": 10,
+        "sizeKiB": 50,
+        "activeFraction": 1,
+        "originDelayMs": 5
+      },
+      "statistics": {
+        "latency_mean_ms": {
+          "mean": 12.42890405,
+          "sd": 0.47851084710380903,
+          "ci95_halfwidth": 0.5941496915987867,
+          "n": 5
+        },
+        "latency_p95_ms": {
+          "mean": 14.412279999999999,
+          "sd": 0.9474237103851689,
+          "ci95_halfwidth": 1.1763819122298962,
+          "n": 5
+        },
+        "origin_reads_per_mutation": {
+          "mean": 1,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "application_bytes_per_mutation": {
+          "mean": 512580,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "websocket_payload_bytes_per_mutation": {
+          "mean": 570,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "coalesced_per_mutation": {
+          "mean": 9,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        }
+      }
+    },
+    "FULL_PUSH|100|50|1|5": {
+      "config": {
+        "mode": "FULL_PUSH",
+        "n": 100,
+        "sizeKiB": 50,
+        "activeFraction": 1,
+        "originDelayMs": 5
+      },
+      "statistics": {
+        "latency_mean_ms": {
+          "mean": 4.0448562925,
+          "sd": 0.042191445129922914,
+          "ci95_halfwidth": 0.052387598450014915,
+          "n": 5
+        },
+        "latency_p95_ms": {
+          "mean": 7.83598,
+          "sd": 0.20456902746994723,
+          "ci95_halfwidth": 0.2540059965569908,
+          "n": 5
+        },
+        "origin_reads_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "application_bytes_per_mutation": {
+          "mean": 5126500,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "websocket_payload_bytes_per_mutation": {
+          "mean": 5126500,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "coalesced_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        }
+      }
+    },
+    "PULL_SINGLEFLIGHT|10|10|1|5": {
+      "config": {
+        "mode": "PULL_SINGLEFLIGHT",
+        "n": 10,
+        "sizeKiB": 10,
+        "activeFraction": 1,
+        "originDelayMs": 5
+      },
+      "statistics": {
+        "latency_mean_ms": {
+          "mean": 13.80459875,
+          "sd": 0.2391111858609305,
+          "ci95_halfwidth": 0.2968957510513269,
+          "n": 5
+        },
+        "latency_p95_ms": {
+          "mean": 15.905479999999999,
+          "sd": 1.5512695678056732,
+          "ci95_halfwidth": 1.9261555738534208,
+          "n": 5
+        },
+        "origin_reads_per_mutation": {
+          "mean": 1,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "application_bytes_per_mutation": {
+          "mean": 102980,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "websocket_payload_bytes_per_mutation": {
+          "mean": 570,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "coalesced_per_mutation": {
+          "mean": 9,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        }
+      }
+    },
+    "FULL_PUSH|100|50|0.5|5": {
+      "config": {
+        "mode": "FULL_PUSH",
+        "n": 100,
+        "sizeKiB": 50,
+        "activeFraction": 0.5,
+        "originDelayMs": 5
+      },
+      "statistics": {
+        "latency_mean_ms": {
+          "mean": 2.21403265,
+          "sd": 0.15799110840985636,
+          "ci95_halfwidth": 0.19617187134882696,
+          "n": 5
+        },
+        "latency_p95_ms": {
+          "mean": 4.0139000000000005,
+          "sd": 0.3842672572572376,
+          "ci95_halfwidth": 0.47713081902481697,
+          "n": 5
+        },
+        "origin_reads_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "application_bytes_per_mutation": {
+          "mean": 5126500,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "websocket_payload_bytes_per_mutation": {
+          "mean": 5126500,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "coalesced_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        }
+      }
+    },
+    "DELTA_PUSH|10|50|1|5": {
+      "config": {
+        "mode": "DELTA_PUSH",
+        "n": 10,
+        "sizeKiB": 50,
+        "activeFraction": 1,
+        "originDelayMs": 5
+      },
+      "statistics": {
+        "latency_mean_ms": {
+          "mean": 0.178730175,
+          "sd": 0.012608238748867243,
+          "ci95_halfwidth": 0.015655196135226156,
+          "n": 5
+        },
+        "latency_p95_ms": {
+          "mean": 0.29522,
+          "sd": 0.024140567516112786,
+          "ci95_halfwidth": 0.02997447358096457,
+          "n": 5
+        },
+        "origin_reads_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "application_bytes_per_mutation": {
+          "mean": 921.75,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "websocket_payload_bytes_per_mutation": {
+          "mean": 921.75,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "coalesced_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        }
+      }
+    },
+    "DELTA_PUSH|100|50|0.1|5": {
+      "config": {
+        "mode": "DELTA_PUSH",
+        "n": 100,
+        "sizeKiB": 50,
+        "activeFraction": 0.1,
+        "originDelayMs": 5
+      },
+      "statistics": {
+        "latency_mean_ms": {
+          "mean": 0.19895125,
+          "sd": 0.024747168454662398,
+          "ci95_halfwidth": 0.03072766812763824,
+          "n": 5
+        },
+        "latency_p95_ms": {
+          "mean": 0.29156,
+          "sd": 0.01891713508964822,
+          "ci95_halfwidth": 0.023488725589973378,
+          "n": 5
+        },
+        "origin_reads_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "application_bytes_per_mutation": {
+          "mean": 9217.5,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "websocket_payload_bytes_per_mutation": {
+          "mean": 9217.5,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "coalesced_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        }
+      }
+    },
+    "PULL_SINGLEFLIGHT|100|50|1|0": {
+      "config": {
+        "mode": "PULL_SINGLEFLIGHT",
+        "n": 100,
+        "sizeKiB": 50,
+        "activeFraction": 1,
+        "originDelayMs": 0
+      },
+      "statistics": {
+        "latency_mean_ms": {
+          "mean": 15.9186511375,
+          "sd": 1.1969905313064324,
+          "ci95_halfwidth": 1.4862600489139954,
+          "n": 5
+        },
+        "latency_p95_ms": {
+          "mean": 25.55122,
+          "sd": 2.5615020304501033,
+          "ci95_halfwidth": 3.1805248525357412,
+          "n": 5
+        },
+        "origin_reads_per_mutation": {
+          "mean": 1,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "application_bytes_per_mutation": {
+          "mean": 5125800,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "websocket_payload_bytes_per_mutation": {
+          "mean": 5700,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "coalesced_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        }
+      }
+    },
+    "DELTA_PUSH|100|50|1|5": {
+      "config": {
+        "mode": "DELTA_PUSH",
+        "n": 100,
+        "sizeKiB": 50,
+        "activeFraction": 1,
+        "originDelayMs": 5
+      },
+      "statistics": {
+        "latency_mean_ms": {
+          "mean": 1.16099303,
+          "sd": 0.0994935177509718,
+          "ci95_halfwidth": 0.12353751904602907,
+          "n": 5
+        },
+        "latency_p95_ms": {
+          "mean": 2.15592,
+          "sd": 0.2860445542218904,
+          "ci95_halfwidth": 0.3551712248595665,
+          "n": 5
+        },
+        "origin_reads_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "application_bytes_per_mutation": {
+          "mean": 9217.5,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "websocket_payload_bytes_per_mutation": {
+          "mean": 9217.5,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "coalesced_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        }
+      }
+    },
+    "PULL_CACHE|50|50|1|5": {
+      "config": {
+        "mode": "PULL_CACHE",
+        "n": 50,
+        "sizeKiB": 50,
+        "activeFraction": 1,
+        "originDelayMs": 5
+      },
+      "statistics": {
+        "latency_mean_ms": {
+          "mean": 20.01853599,
+          "sd": 0.9643741044595021,
+          "ci95_halfwidth": 1.197428606307362,
+          "n": 5
+        },
+        "latency_p95_ms": {
+          "mean": 28.79906,
+          "sd": 2.357214479634808,
+          "ci95_halfwidth": 2.926868355407166,
+          "n": 5
+        },
+        "origin_reads_per_mutation": {
+          "mean": 49.652499999999996,
+          "sd": 0.3359222380254107,
+          "ci95_halfwidth": 0.4171025491521888,
+          "n": 5
+        },
+        "application_bytes_per_mutation": {
+          "mean": 2562900,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "websocket_payload_bytes_per_mutation": {
+          "mean": 2850,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "coalesced_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        }
+      }
+    },
+    "PULL_SINGLEFLIGHT|100|50|1|5": {
+      "config": {
+        "mode": "PULL_SINGLEFLIGHT",
+        "n": 100,
+        "sizeKiB": 50,
+        "activeFraction": 1,
+        "originDelayMs": 5
+      },
+      "statistics": {
+        "latency_mean_ms": {
+          "mean": 17.5365669525,
+          "sd": 1.1055293104536918,
+          "ci95_halfwidth": 1.3726959437493842,
+          "n": 5
+        },
+        "latency_p95_ms": {
+          "mean": 28.91186,
+          "sd": 3.1540342139869066,
+          "ci95_halfwidth": 3.916250732610456,
+          "n": 5
+        },
+        "origin_reads_per_mutation": {
+          "mean": 1,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "application_bytes_per_mutation": {
+          "mean": 5125800,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "websocket_payload_bytes_per_mutation": {
+          "mean": 5700,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "coalesced_per_mutation": {
+          "mean": 80.5475,
+          "sd": 5.215559653575058,
+          "ci95_halfwidth": 6.475972652328258,
+          "n": 5
+        }
+      }
+    },
+    "FULL_PUSH|10|50|1|5": {
+      "config": {
+        "mode": "FULL_PUSH",
+        "n": 10,
+        "sizeKiB": 50,
+        "activeFraction": 1,
+        "originDelayMs": 5
+      },
+      "statistics": {
+        "latency_mean_ms": {
+          "mean": 0.692449675,
+          "sd": 0.06658986577659781,
+          "ci95_halfwidth": 0.0826822389800226,
+          "n": 5
+        },
+        "latency_p95_ms": {
+          "mean": 1.1673,
+          "sd": 0.12081628615381286,
+          "ci95_halfwidth": 0.15001323291387364,
+          "n": 5
+        },
+        "origin_reads_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "application_bytes_per_mutation": {
+          "mean": 512650,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "websocket_payload_bytes_per_mutation": {
+          "mean": 512650,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "coalesced_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        }
+      }
+    },
+    "PULL_SINGLEFLIGHT|50|50|1|5": {
+      "config": {
+        "mode": "PULL_SINGLEFLIGHT",
+        "n": 50,
+        "sizeKiB": 50,
+        "activeFraction": 1,
+        "originDelayMs": 5
+      },
+      "statistics": {
+        "latency_mean_ms": {
+          "mean": 20.03728536,
+          "sd": 0.7582680000273656,
+          "ci95_halfwidth": 0.9415140766239526,
+          "n": 5
+        },
+        "latency_p95_ms": {
+          "mean": 25.682579999999998,
+          "sd": 0.7469251816614563,
+          "ci95_halfwidth": 0.9274301074208384,
+          "n": 5
+        },
+        "origin_reads_per_mutation": {
+          "mean": 1,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "application_bytes_per_mutation": {
+          "mean": 2562900,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "websocket_payload_bytes_per_mutation": {
+          "mean": 2850,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "coalesced_per_mutation": {
+          "mean": 48.69,
+          "sd": 0.2416415216803604,
+          "ci95_halfwidth": 0.3000375779416784,
+          "n": 5
+        }
+      }
+    },
+    "PULL_VERSIONED|100|50|1|5": {
+      "config": {
+        "mode": "PULL_VERSIONED",
+        "n": 100,
+        "sizeKiB": 50,
+        "activeFraction": 1,
+        "originDelayMs": 5
+      },
+      "statistics": {
+        "latency_mean_ms": {
+          "mean": 25.8096365,
+          "sd": 3.205031600963238,
+          "ci95_halfwidth": 3.979572352021432,
+          "n": 5
+        },
+        "latency_p95_ms": {
+          "mean": 48.00782,
+          "sd": 8.321278032069353,
+          "ci95_halfwidth": 10.3322313514644,
+          "n": 5
+        },
+        "origin_reads_per_mutation": {
+          "mean": 100,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "application_bytes_per_mutation": {
+          "mean": 5125800,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "websocket_payload_bytes_per_mutation": {
+          "mean": 5700,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "coalesced_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        }
+      }
+    },
+    "PULL_SINGLEFLIGHT|100|50|0.1|5": {
+      "config": {
+        "mode": "PULL_SINGLEFLIGHT",
+        "n": 100,
+        "sizeKiB": 50,
+        "activeFraction": 0.1,
+        "originDelayMs": 5
+      },
+      "statistics": {
+        "latency_mean_ms": {
+          "mean": 12.408887475,
+          "sd": 0.2747638244951446,
+          "ci95_halfwidth": 0.3411643488843992,
+          "n": 5
+        },
+        "latency_p95_ms": {
+          "mean": 14.09044,
+          "sd": 0.8822468180730377,
+          "ci95_halfwidth": 1.095454111531119,
+          "n": 5
+        },
+        "origin_reads_per_mutation": {
+          "mean": 1,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "application_bytes_per_mutation": {
+          "mean": 517710,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "websocket_payload_bytes_per_mutation": {
+          "mean": 5700,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "coalesced_per_mutation": {
+          "mean": 9,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        }
+      }
+    },
+    "FULL_PUSH|50|50|1|5": {
+      "config": {
+        "mode": "FULL_PUSH",
+        "n": 50,
+        "sizeKiB": 50,
+        "activeFraction": 1,
+        "originDelayMs": 5
+      },
+      "statistics": {
+        "latency_mean_ms": {
+          "mean": 2.57620455,
+          "sd": 0.6835644063332263,
+          "ci95_halfwidth": 0.8487573137974979,
+          "n": 5
+        },
+        "latency_p95_ms": {
+          "mean": 4.93994,
+          "sd": 1.5244988596256805,
+          "ci95_halfwidth": 1.8929153492999053,
+          "n": 5
+        },
+        "origin_reads_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "application_bytes_per_mutation": {
+          "mean": 2563250,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "websocket_payload_bytes_per_mutation": {
+          "mean": 2563250,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "coalesced_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        }
+      }
+    },
+    "FULL_PUSH|10|10|1|5": {
+      "config": {
+        "mode": "FULL_PUSH",
+        "n": 10,
+        "sizeKiB": 10,
+        "activeFraction": 1,
+        "originDelayMs": 5
+      },
+      "statistics": {
+        "latency_mean_ms": {
+          "mean": 0.303155575,
+          "sd": 0.06192849352066512,
+          "ci95_halfwidth": 0.0768943808676051,
+          "n": 5
+        },
+        "latency_p95_ms": {
+          "mean": 0.48668,
+          "sd": 0.1312332160697131,
+          "ci95_halfwidth": 0.16294755976225878,
+          "n": 5
+        },
+        "origin_reads_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "application_bytes_per_mutation": {
+          "mean": 103050,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "websocket_payload_bytes_per_mutation": {
+          "mean": 103050,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "coalesced_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        }
+      }
+    },
+    "DELTA_PUSH|100|50|0.5|5": {
+      "config": {
+        "mode": "DELTA_PUSH",
+        "n": 100,
+        "sizeKiB": 50,
+        "activeFraction": 0.5,
+        "originDelayMs": 5
+      },
+      "statistics": {
+        "latency_mean_ms": {
+          "mean": 0.632793705,
+          "sd": 0.02578355543818945,
+          "ci95_halfwidth": 0.03201451253329078,
+          "n": 5
+        },
+        "latency_p95_ms": {
+          "mean": 1.16544,
+          "sd": 0.06347044981721808,
+          "ci95_halfwidth": 0.07880897248783852,
+          "n": 5
+        },
+        "origin_reads_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "application_bytes_per_mutation": {
+          "mean": 9217.5,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "websocket_payload_bytes_per_mutation": {
+          "mean": 9217.5,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "coalesced_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        }
+      }
+    },
+    "DELTA_PUSH|10|250|1|5": {
+      "config": {
+        "mode": "DELTA_PUSH",
+        "n": 10,
+        "sizeKiB": 250,
+        "activeFraction": 1,
+        "originDelayMs": 5
+      },
+      "statistics": {
+        "latency_mean_ms": {
+          "mean": 0.26067655,
+          "sd": 0.025160266161493357,
+          "ci95_halfwidth": 0.031240596677950774,
+          "n": 5
+        },
+        "latency_p95_ms": {
+          "mean": 0.43472,
+          "sd": 0.038426449224459966,
+          "ci95_halfwidth": 0.04771273858081698,
+          "n": 5
+        },
+        "origin_reads_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "application_bytes_per_mutation": {
+          "mean": 921.75,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "websocket_payload_bytes_per_mutation": {
+          "mean": 921.75,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "coalesced_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        }
+      }
+    },
+    "PULL_SINGLEFLIGHT|10|250|1|5": {
+      "config": {
+        "mode": "PULL_SINGLEFLIGHT",
+        "n": 10,
+        "sizeKiB": 250,
+        "activeFraction": 1,
+        "originDelayMs": 5
+      },
+      "statistics": {
+        "latency_mean_ms": {
+          "mean": 20.313959699999998,
+          "sd": 0.09013831743677483,
+          "ci95_halfwidth": 0.11192150361990612,
+          "n": 5
+        },
+        "latency_p95_ms": {
+          "mean": 28.87642,
+          "sd": 1.9165518965058057,
+          "ci95_halfwidth": 2.3797134905804103,
+          "n": 5
+        },
+        "origin_reads_per_mutation": {
+          "mean": 1,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "application_bytes_per_mutation": {
+          "mean": 2560580,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "websocket_payload_bytes_per_mutation": {
+          "mean": 570,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "coalesced_per_mutation": {
+          "mean": 9,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        }
+      }
+    },
+    "PULL_VERSIONED|10|50|1|5": {
+      "config": {
+        "mode": "PULL_VERSIONED",
+        "n": 10,
+        "sizeKiB": 50,
+        "activeFraction": 1,
+        "originDelayMs": 5
+      },
+      "statistics": {
+        "latency_mean_ms": {
+          "mean": 13.422039825,
+          "sd": 1.981016176675618,
+          "ci95_halfwidth": 2.459756466437387,
+          "n": 5
+        },
+        "latency_p95_ms": {
+          "mean": 18.83878,
+          "sd": 4.5577264921230185,
+          "ci95_halfwidth": 5.659164898928695,
+          "n": 5
+        },
+        "origin_reads_per_mutation": {
+          "mean": 10,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "application_bytes_per_mutation": {
+          "mean": 512580,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "websocket_payload_bytes_per_mutation": {
+          "mean": 570,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "coalesced_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        }
+      }
+    },
+    "DELTA_PUSH|50|50|1|5": {
+      "config": {
+        "mode": "DELTA_PUSH",
+        "n": 50,
+        "sizeKiB": 50,
+        "activeFraction": 1,
+        "originDelayMs": 5
+      },
+      "statistics": {
+        "latency_mean_ms": {
+          "mean": 0.679518725,
+          "sd": 0.08059581520892539,
+          "ci95_halfwidth": 0.10007292215080624,
+          "n": 5
+        },
+        "latency_p95_ms": {
+          "mean": 1.27998,
+          "sd": 0.19918513247730113,
+          "ci95_halfwidth": 0.24732100797451262,
+          "n": 5
+        },
+        "origin_reads_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "application_bytes_per_mutation": {
+          "mean": 4608.75,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "websocket_payload_bytes_per_mutation": {
+          "mean": 4608.75,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "coalesced_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        }
+      }
+    },
+    "FULL_PUSH|10|250|1|5": {
+      "config": {
+        "mode": "FULL_PUSH",
+        "n": 10,
+        "sizeKiB": 250,
+        "activeFraction": 1,
+        "originDelayMs": 5
+      },
+      "statistics": {
+        "latency_mean_ms": {
+          "mean": 3.8878755750000003,
+          "sd": 0.14855064200889426,
+          "ci95_halfwidth": 0.18444998409250005,
+          "n": 5
+        },
+        "latency_p95_ms": {
+          "mean": 7.18086,
+          "sd": 0.7629319681334635,
+          "ci95_halfwidth": 0.9473051579100649,
+          "n": 5
+        },
+        "origin_reads_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "application_bytes_per_mutation": {
+          "mean": 2560650,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "websocket_payload_bytes_per_mutation": {
+          "mean": 2560650,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "coalesced_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        }
+      }
+    },
+    "PULL_SINGLEFLIGHT|100|50|0.5|5": {
+      "config": {
+        "mode": "PULL_SINGLEFLIGHT",
+        "n": 100,
+        "sizeKiB": 50,
+        "activeFraction": 0.5,
+        "originDelayMs": 5
+      },
+      "statistics": {
+        "latency_mean_ms": {
+          "mean": 20.79503389,
+          "sd": 1.0967417994657325,
+          "ci95_halfwidth": 1.3617848077218149,
+          "n": 5
+        },
+        "latency_p95_ms": {
+          "mean": 27.946820000000002,
+          "sd": 4.171415538758996,
+          "ci95_halfwidth": 5.179496496024814,
+          "n": 5
+        },
+        "origin_reads_per_mutation": {
+          "mean": 1,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "application_bytes_per_mutation": {
+          "mean": 2565750,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "websocket_payload_bytes_per_mutation": {
+          "mean": 5700,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "coalesced_per_mutation": {
+          "mean": 48.82,
+          "sd": 0.2162536126865847,
+          "ci95_halfwidth": 0.2685143253544335,
+          "n": 5
+        }
+      }
+    },
+    "PULL_VERSIONED|100|50|1|0": {
+      "config": {
+        "mode": "PULL_VERSIONED",
+        "n": 100,
+        "sizeKiB": 50,
+        "activeFraction": 1,
+        "originDelayMs": 0
+      },
+      "statistics": {
+        "latency_mean_ms": {
+          "mean": 18.791085915,
+          "sd": 2.4498820420050342,
+          "ci95_halfwidth": 3.0419303314035786,
+          "n": 5
+        },
+        "latency_p95_ms": {
+          "mean": 32.25194,
+          "sd": 5.504947486398031,
+          "ci95_halfwidth": 6.835295105862753,
+          "n": 5
+        },
+        "origin_reads_per_mutation": {
+          "mean": 100,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "application_bytes_per_mutation": {
+          "mean": 5125800,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "websocket_payload_bytes_per_mutation": {
+          "mean": 5700,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "coalesced_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        }
+      }
+    },
+    "PULL_CACHE|10|50|1|5": {
+      "config": {
+        "mode": "PULL_CACHE",
+        "n": 10,
+        "sizeKiB": 50,
+        "activeFraction": 1,
+        "originDelayMs": 5
+      },
+      "statistics": {
+        "latency_mean_ms": {
+          "mean": 12.556622,
+          "sd": 1.1203521593323313,
+          "ci95_halfwidth": 1.3911009415528057,
+          "n": 5
+        },
+        "latency_p95_ms": {
+          "mean": 16.46496,
+          "sd": 5.150500219202015,
+          "ci95_halfwidth": 6.395190694923749,
+          "n": 5
+        },
+        "origin_reads_per_mutation": {
+          "mean": 9.9975,
+          "sd": 0.005590169943749157,
+          "ci95_halfwidth": 0.006941112762994102,
+          "n": 5
+        },
+        "application_bytes_per_mutation": {
+          "mean": 512580,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "websocket_payload_bytes_per_mutation": {
+          "mean": 570,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        },
+        "coalesced_per_mutation": {
+          "mean": 0,
+          "sd": 0.0,
+          "ci95_halfwidth": 0.0,
+          "n": 5
+        }
+      }
+    }
+  }
+}

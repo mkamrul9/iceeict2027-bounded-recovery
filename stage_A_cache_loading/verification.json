@@ -1,0 +1,36 @@
+{
+  "verifiedAt": "2026-12-27T18:58:57.700Z",
+  "studyDesignSha256": "b18492a194e0aee81f8099c5919d3f923cc52059bcd112df3e24b1f4295100bb",
+  "runs": 150,
+  "records": 13500,
+  "measurementRecords": 12000,
+  "sourceHashesVerified": true,
+  "rawHashesVerified": true,
+  "independentStateAndByteReconstruction": true,
+  "verifierMutationTests": [
+    {
+      "name": "wrong state hash",
+      "detected": true
+    },
+    {
+      "name": "wrong payload byte count",
+      "detected": true
+    },
+    {
+      "name": "wrong committed version",
+      "detected": true
+    },
+    {
+      "name": "client divergence",
+      "detected": true
+    },
+    {
+      "name": "missing client observation",
+      "detected": true
+    },
+    {
+      "name": "negative latency",
+      "detected": true
+    }
+  ]
+}

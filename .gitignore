@@ -1,0 +1,5 @@
+__pycache__/
+*.pkl
+data/
+figures/
+reviewer_checks/traces/*-*.json

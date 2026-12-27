@@ -1,0 +1,4373 @@
+{
+ "trace": [
+  {
+   "budget": 2048,
+   "mode": "F",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 250.537109375,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 4190,
+    "patch": 1133
+   },
+   "bootKiB": 98.203125
+  },
+  {
+   "budget": 2048,
+   "mode": "R",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 1405.2734375,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 38504,
+    "patch": 6117.916666666667
+   },
+   "bootKiB": 902.4375
+  },
+  {
+   "budget": 384,
+   "mode": "R",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 329.041015625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 4190,
+    "patch": 2249.5
+   },
+   "bootKiB": 98.203125
+  },
+  {
+   "budget": 384,
+   "mode": "TF",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 591.927734375,
+   "patch": 24,
+   "coverage": 48,
+   "size": 0,
+   "p": 0.3333333333333333,
+   "sizes": {
+    "bootstrap": 4190,
+    "coverage": 9577.375,
+    "patch": 708.5
+   },
+   "bootKiB": 98.203125
+  },
+  {
+   "budget": 512,
+   "mode": "R",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 329.041015625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 4190,
+    "patch": 2249.5
+   },
+   "bootKiB": 98.203125
+  },
+  {
+   "budget": 2048,
+   "mode": "F",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 1125.681640625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 38504,
+    "patch": 2141.5
+   },
+   "bootKiB": 902.4375
+  },
+  {
+   "budget": 512,
+   "mode": "F",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 300.599609375,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 4087,
+    "patch": 1879.3333333333333
+   },
+   "bootKiB": 95.7890625
+  },
+  {
+   "budget": 2048,
+   "mode": "R",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 329.041015625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 4190,
+    "patch": 2249.5
+   },
+   "bootKiB": 98.203125
+  },
+  {
+   "budget": 512,
+   "mode": "T",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 283.970703125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 4190,
+    "patch": 2241.25
+   },
+   "bootKiB": 98.203125
+  },
+  {
+   "budget": 384,
+   "mode": "TF",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 412.689453125,
+   "patch": 54,
+   "coverage": 18,
+   "size": 0,
+   "p": 0.75,
+   "sizes": {
+    "bootstrap": 5364,
+    "patch": 913.8888888888889,
+    "coverage": 11980.666666666666
+   },
+   "bootKiB": 125.71875
+  },
+  {
+   "budget": 384,
+   "mode": "TF",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 2907.599609375,
+   "patch": 30,
+   "coverage": 42,
+   "size": 0,
+   "p": 0.4166666666666667,
+   "sizes": {
+    "bootstrap": 38504,
+    "patch": 1649.2,
+    "coverage": 47022.71428571428
+   },
+   "bootKiB": 902.4375
+  },
+  {
+   "budget": 2048,
+   "mode": "TF",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 255.529296875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 4087,
+    "patch": 1871.0833333333333
+   },
+   "bootKiB": 95.7890625
+  },
+  {
+   "budget": 512,
+   "mode": "R",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 493.3203125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9971,
+    "patch": 2658.9166666666665
+   },
+   "bootKiB": 233.6953125
+  },
+  {
+   "budget": 512,
+   "mode": "R",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 422.697265625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 5364,
+    "patch": 3190.1666666666665
+   },
+   "bootKiB": 125.71875
+  },
+  {
+   "budget": 2048,
+   "mode": "B",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 826.044921875,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9971,
+    "patch": 230.03125
+   },
+   "bootKiB": 233.6953125
+  },
+  {
+   "budget": 2048,
+   "mode": "L",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 314.041015625,
+   "patch": 66,
+   "coverage": 6,
+   "size": 0,
+   "p": 0.9166666666666666,
+   "sizes": {
+    "bootstrap": 5364,
+    "patch": 859.5454545454545,
+    "coverage": 10283
+   },
+   "bootKiB": 125.71875
+  },
+  {
+   "budget": 384,
+   "mode": "T",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 283.970703125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 4190,
+    "patch": 2241.25
+   },
+   "bootKiB": 98.203125
+  },
+  {
+   "budget": 2048,
+   "mode": "F",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 278.275390625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 5364,
+    "patch": 1136.5
+   },
+   "bootKiB": 125.71875
+  },
+  {
+   "budget": 384,
+   "mode": "R",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 493.296875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9971,
+    "patch": 2658.9166666666665
+   },
+   "bootKiB": 233.6953125
+  },
+  {
+   "budget": 512,
+   "mode": "T",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 1360.1796875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 38504,
+    "patch": 6109.666666666667
+   },
+   "bootKiB": 902.4375
+  },
+  {
+   "budget": 384,
+   "mode": "F",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 793.82421875,
+   "patch": 30,
+   "coverage": 42,
+   "size": 0,
+   "p": 0.4166666666666667,
+   "sizes": {
+    "bootstrap": 4087,
+    "patch": 962,
+    "coverage": 14560.42857142857
+   },
+   "bootKiB": 95.7890625
+  },
+  {
+   "budget": 2048,
+   "mode": "TF",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 309.412109375,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9971,
+    "patch": 676.4166666666666
+   },
+   "bootKiB": 233.6953125
+  },
+  {
+   "budget": 2048,
+   "mode": "B",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 759.107421875,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 5364,
+    "patch": 248.28125
+   },
+   "bootKiB": 125.71875
+  },
+  {
+   "budget": 2048,
+   "mode": "TF",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 1080.587890625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 38504,
+    "patch": 2133.25
+   },
+   "bootKiB": 902.4375
+  },
+  {
+   "budget": 512,
+   "mode": "TF",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 205.443359375,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 4190,
+    "patch": 1124.75
+   },
+   "bootKiB": 98.203125
+  },
+  {
+   "budget": 512,
+   "mode": "R",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 1405.25,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 38504,
+    "patch": 6117.916666666667
+   },
+   "bootKiB": 902.4375
+  },
+  {
+   "budget": 2048,
+   "mode": "TF",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 205.443359375,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 4190,
+    "patch": 1124.75
+   },
+   "bootKiB": 98.203125
+  },
+  {
+   "budget": 2048,
+   "mode": "T",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 1360.1796875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 38504,
+    "patch": 6109.666666666667
+   },
+   "bootKiB": 902.4375
+  },
+  {
+   "budget": 512,
+   "mode": "B",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 826.021484375,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9971,
+    "patch": 230.03125
+   },
+   "bootKiB": 233.6953125
+  },
+  {
+   "budget": 512,
+   "mode": "TF",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 309.412109375,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9971,
+    "patch": 676.4166666666666
+   },
+   "bootKiB": 233.6953125
+  },
+  {
+   "budget": 384,
+   "mode": "F",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 418.4140625,
+   "patch": 66,
+   "coverage": 6,
+   "size": 0,
+   "p": 0.9166666666666666,
+   "sizes": {
+    "bootstrap": 9971,
+    "patch": 669.3636363636364,
+    "coverage": 11764
+   },
+   "bootKiB": 233.6953125
+  },
+  {
+   "budget": 384,
+   "mode": "F",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 457.736328125,
+   "patch": 54,
+   "coverage": 18,
+   "size": 0,
+   "p": 0.75,
+   "sizes": {
+    "bootstrap": 5364,
+    "patch": 922.1111111111111,
+    "coverage": 11989
+   },
+   "bootKiB": 125.71875
+  },
+  {
+   "budget": 512,
+   "mode": "T",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 448.2265625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9971,
+    "patch": 2650.6666666666665
+   },
+   "bootKiB": 233.6953125
+  },
+  {
+   "budget": 2048,
+   "mode": "B",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 811.232421875,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 4190,
+    "patch": 283.6666666666667
+   },
+   "bootKiB": 98.203125
+  },
+  {
+   "budget": 384,
+   "mode": "R",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 1405.2734375,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 38504,
+    "patch": 6117.916666666667
+   },
+   "bootKiB": 902.4375
+  },
+  {
+   "budget": 512,
+   "mode": "L",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 1139.791015625,
+   "patch": 0,
+   "coverage": 72,
+   "size": 0,
+   "p": 0.0,
+   "sizes": {
+    "bootstrap": 9971,
+    "coverage": 11853.166666666666
+   },
+   "bootKiB": 233.6953125
+  },
+  {
+   "budget": 2048,
+   "mode": "T",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 283.947265625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 4190,
+    "patch": 2241.25
+   },
+   "bootKiB": 98.203125
+  },
+  {
+   "budget": 512,
+   "mode": "T",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 377.603515625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 5364,
+    "patch": 3181.9166666666665
+   },
+   "bootKiB": 125.71875
+  },
+  {
+   "budget": 384,
+   "mode": "T",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 1360.1796875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 38504,
+    "patch": 6109.666666666667
+   },
+   "bootKiB": 902.4375
+  },
+  {
+   "budget": 384,
+   "mode": "TF",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 373.34375,
+   "patch": 66,
+   "coverage": 6,
+   "size": 0,
+   "p": 0.9166666666666666,
+   "sizes": {
+    "bootstrap": 9971,
+    "patch": 661.0909090909091,
+    "coverage": 11756
+   },
+   "bootKiB": 233.6953125
+  },
+  {
+   "budget": 512,
+   "mode": "TF",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 1080.587890625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 38504,
+    "patch": 2133.25
+   },
+   "bootKiB": 902.4375
+  },
+  {
+   "budget": 384,
+   "mode": "T",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 356.966796875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 4087,
+    "patch": 3314.0833333333335
+   },
+   "bootKiB": 95.7890625
+  },
+  {
+   "budget": 512,
+   "mode": "L",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 874.947265625,
+   "patch": 0,
+   "coverage": 72,
+   "size": 0,
+   "p": 0.0,
+   "sizes": {
+    "bootstrap": 4190,
+    "coverage": 10013.833333333334
+   },
+   "bootKiB": 98.203125
+  },
+  {
+   "budget": 512,
+   "mode": "F",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 250.513671875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 4190,
+    "patch": 1133
+   },
+   "bootKiB": 98.203125
+  },
+  {
+   "budget": 2048,
+   "mode": "T",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 448.2265625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9971,
+    "patch": 2650.6666666666665
+   },
+   "bootKiB": 233.6953125
+  },
+  {
+   "budget": 384,
+   "mode": "T",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 377.603515625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 5364,
+    "patch": 3181.9166666666665
+   },
+   "bootKiB": 125.71875
+  },
+  {
+   "budget": 2048,
+   "mode": "R",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 493.296875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9971,
+    "patch": 2658.9166666666665
+   },
+   "bootKiB": 233.6953125
+  },
+  {
+   "budget": 2048,
+   "mode": "T",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 356.966796875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 4087,
+    "patch": 3314.0833333333335
+   },
+   "bootKiB": 95.7890625
+  },
+  {
+   "budget": 512,
+   "mode": "F",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 1125.658203125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 38504,
+    "patch": 2141.5
+   },
+   "bootKiB": 902.4375
+  },
+  {
+   "budget": 512,
+   "mode": "B",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 947.521484375,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 4087,
+    "patch": 345.3229166666667
+   },
+   "bootKiB": 95.7890625
+  },
+  {
+   "budget": 384,
+   "mode": "F",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 636.974609375,
+   "patch": 24,
+   "coverage": 48,
+   "size": 0,
+   "p": 0.3333333333333333,
+   "sizes": {
+    "bootstrap": 4190,
+    "coverage": 9585.5,
+    "patch": 717
+   },
+   "bootKiB": 98.203125
+  },
+  {
+   "budget": 384,
+   "mode": "TF",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 748.75390625,
+   "patch": 30,
+   "coverage": 42,
+   "size": 0,
+   "p": 0.4166666666666667,
+   "sizes": {
+    "bootstrap": 4087,
+    "patch": 953.6,
+    "coverage": 14552.285714285714
+   },
+   "bootKiB": 95.7890625
+  },
+  {
+   "budget": 384,
+   "mode": "R",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 422.673828125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 5364,
+    "patch": 3190.1666666666665
+   },
+   "bootKiB": 125.71875
+  },
+  {
+   "budget": 384,
+   "mode": "L",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 1000.548828125,
+   "patch": 0,
+   "coverage": 72,
+   "size": 0,
+   "p": 0.0,
+   "sizes": {
+    "bootstrap": 5364,
+    "coverage": 11408.833333333334
+   },
+   "bootKiB": 125.71875
+  },
+  {
+   "budget": 512,
+   "mode": "T",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 356.966796875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 4087,
+    "patch": 3314.0833333333335
+   },
+   "bootKiB": 95.7890625
+  },
+  {
+   "budget": 2048,
+   "mode": "B",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 947.521484375,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 4087,
+    "patch": 345.3229166666667
+   },
+   "bootKiB": 95.7890625
+  },
+  {
+   "budget": 384,
+   "mode": "B",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 947.521484375,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 4087,
+    "patch": 345.3229166666667
+   },
+   "bootKiB": 95.7890625
+  },
+  {
+   "budget": 384,
+   "mode": "L",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 1139.767578125,
+   "patch": 0,
+   "coverage": 72,
+   "size": 0,
+   "p": 0.0,
+   "sizes": {
+    "bootstrap": 9971,
+    "coverage": 11853.166666666666
+   },
+   "bootKiB": 233.6953125
+  },
+  {
+   "budget": 384,
+   "mode": "L",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 1220.638671875,
+   "patch": 0,
+   "coverage": 72,
+   "size": 0,
+   "p": 0.0,
+   "sizes": {
+    "bootstrap": 4087,
+    "coverage": 14964.666666666666
+   },
+   "bootKiB": 95.7890625
+  },
+  {
+   "budget": 512,
+   "mode": "F",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 354.505859375,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9971,
+    "patch": 684.6666666666666
+   },
+   "bootKiB": 233.6953125
+  },
+  {
+   "budget": 2048,
+   "mode": "L",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 319.033203125,
+   "patch": 60,
+   "coverage": 12,
+   "size": 0,
+   "p": 0.8333333333333334,
+   "sizes": {
+    "bootstrap": 4190,
+    "patch": 933.9,
+    "coverage": 7973.5
+   },
+   "bootKiB": 98.203125
+  },
+  {
+   "budget": 512,
+   "mode": "L",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 1000.572265625,
+   "patch": 0,
+   "coverage": 72,
+   "size": 0,
+   "p": 0.0,
+   "sizes": {
+    "bootstrap": 5364,
+    "coverage": 11408.833333333334
+   },
+   "bootKiB": 125.71875
+  },
+  {
+   "budget": 2048,
+   "mode": "L",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 2382.72265625,
+   "patch": 42,
+   "coverage": 30,
+   "size": 0,
+   "p": 0.5833333333333334,
+   "sizes": {
+    "bootstrap": 38504,
+    "coverage": 46917,
+    "patch": 806.8571428571429
+   },
+   "bootKiB": 902.4375
+  },
+  {
+   "budget": 384,
+   "mode": "F",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 2952.669921875,
+   "patch": 30,
+   "coverage": 42,
+   "size": 0,
+   "p": 0.4166666666666667,
+   "sizes": {
+    "bootstrap": 38504,
+    "patch": 1657.2,
+    "coverage": 47031.142857142855
+   },
+   "bootKiB": 902.4375
+  },
+  {
+   "budget": 2048,
+   "mode": "R",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 402.060546875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 4087,
+    "patch": 3322.3333333333335
+   },
+   "bootKiB": 95.7890625
+  },
+  {
+   "budget": 512,
+   "mode": "B",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 759.130859375,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 5364,
+    "patch": 248.28125
+   },
+   "bootKiB": 125.71875
+  },
+  {
+   "budget": 2048,
+   "mode": "L",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 347.234375,
+   "patch": 66,
+   "coverage": 6,
+   "size": 0,
+   "p": 0.9166666666666666,
+   "sizes": {
+    "bootstrap": 4087,
+    "patch": 1060.8181818181818,
+    "coverage": 18842
+   },
+   "bootKiB": 95.7890625
+  },
+  {
+   "budget": 512,
+   "mode": "B",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 811.232421875,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 4190,
+    "patch": 283.6666666666667
+   },
+   "bootKiB": 98.203125
+  },
+  {
+   "budget": 512,
+   "mode": "TF",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 255.529296875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 4087,
+    "patch": 1871.0833333333333
+   },
+   "bootKiB": 95.7890625
+  },
+  {
+   "budget": 512,
+   "mode": "B",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 1953.013671875,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 38504,
+    "patch": 433.6875
+   },
+   "bootKiB": 902.4375
+  },
+  {
+   "budget": 384,
+   "mode": "B",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 811.232421875,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 4190,
+    "patch": 283.6666666666667
+   },
+   "bootKiB": 98.203125
+  },
+  {
+   "budget": 512,
+   "mode": "L",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 1220.662109375,
+   "patch": 0,
+   "coverage": 72,
+   "size": 0,
+   "p": 0.0,
+   "sizes": {
+    "bootstrap": 4087,
+    "coverage": 14964.666666666666
+   },
+   "bootKiB": 95.7890625
+  },
+  {
+   "budget": 384,
+   "mode": "R",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 402.037109375,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 4087,
+    "patch": 3322.3333333333335
+   },
+   "bootKiB": 95.7890625
+  },
+  {
+   "budget": 2048,
+   "mode": "T",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 377.626953125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 5364,
+    "patch": 3181.9166666666665
+   },
+   "bootKiB": 125.71875
+  },
+  {
+   "budget": 512,
+   "mode": "F",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 278.298828125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 5364,
+    "patch": 1136.5
+   },
+   "bootKiB": 125.71875
+  },
+  {
+   "budget": 512,
+   "mode": "L",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 4175.0234375,
+   "patch": 0,
+   "coverage": 72,
+   "size": 0,
+   "p": 0.0,
+   "sizes": {
+    "bootstrap": 38504,
+    "coverage": 45509.916666666664
+   },
+   "bootKiB": 902.4375
+  },
+  {
+   "budget": 512,
+   "mode": "R",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 402.060546875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 4087,
+    "patch": 3322.3333333333335
+   },
+   "bootKiB": 95.7890625
+  },
+  {
+   "budget": 384,
+   "mode": "L",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 4175.0234375,
+   "patch": 0,
+   "coverage": 72,
+   "size": 0,
+   "p": 0.0,
+   "sizes": {
+    "bootstrap": 38504,
+    "coverage": 45509.916666666664
+   },
+   "bootKiB": 902.4375
+  },
+  {
+   "budget": 2048,
+   "mode": "B",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 1953.013671875,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 38504,
+    "patch": 433.6875
+   },
+   "bootKiB": 902.4375
+  },
+  {
+   "budget": 2048,
+   "mode": "R",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 422.673828125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 5364,
+    "patch": 3190.1666666666665
+   },
+   "bootKiB": 125.71875
+  },
+  {
+   "budget": 2048,
+   "mode": "TF",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 233.228515625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 5364,
+    "patch": 1128.25
+   },
+   "bootKiB": 125.71875
+  },
+  {
+   "budget": 2048,
+   "mode": "F",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 354.505859375,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9971,
+    "patch": 684.6666666666666
+   },
+   "bootKiB": 233.6953125
+  },
+  {
+   "budget": 512,
+   "mode": "TF",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 233.228515625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 5364,
+    "patch": 1128.25
+   },
+   "bootKiB": 125.71875
+  },
+  {
+   "budget": 384,
+   "mode": "L",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 874.947265625,
+   "patch": 0,
+   "coverage": 72,
+   "size": 0,
+   "p": 0.0,
+   "sizes": {
+    "bootstrap": 4190,
+    "coverage": 10013.833333333334
+   },
+   "bootKiB": 98.203125
+  },
+  {
+   "budget": 384,
+   "mode": "B",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 1952.990234375,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 38504,
+    "patch": 433.6875
+   },
+   "bootKiB": 902.4375
+  },
+  {
+   "budget": 2048,
+   "mode": "L",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 479.046875,
+   "patch": 60,
+   "coverage": 12,
+   "size": 0,
+   "p": 0.8333333333333334,
+   "sizes": {
+    "bootstrap": 9971,
+    "coverage": 11429,
+    "patch": 661.7
+   },
+   "bootKiB": 233.6953125
+  },
+  {
+   "budget": 384,
+   "mode": "B",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 759.107421875,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 5364,
+    "patch": 248.28125
+   },
+   "bootKiB": 125.71875
+  },
+  {
+   "budget": 2048,
+   "mode": "F",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 300.576171875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 4087,
+    "patch": 1879.3333333333333
+   },
+   "bootKiB": 95.7890625
+  },
+  {
+   "budget": 384,
+   "mode": "T",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 448.25,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9971,
+    "patch": 2650.6666666666665
+   },
+   "bootKiB": 233.6953125
+  },
+  {
+   "budget": 384,
+   "mode": "B",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 826.021484375,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9971,
+    "patch": 230.03125
+   },
+   "bootKiB": 233.6953125
+  }
+ ],
+ "c": [
+  {
+   "budget": 2048,
+   "mode": "F",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 101.814453125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1783,
+    "patch": 310.75
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 2048,
+   "mode": "R",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 311.10546875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9338,
+    "patch": 766.9166666666666
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 384,
+   "mode": "R",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 102.72265625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1783,
+    "patch": 323.6666666666667
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 384,
+   "mode": "TF",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 93.44140625,
+   "patch": 24,
+   "coverage": 48,
+   "size": 0,
+   "p": 0.3333333333333333,
+   "sizes": {
+    "bootstrap": 1783,
+    "coverage": 472,
+    "patch": 148.5
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 512,
+   "mode": "R",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 102.67578125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1783,
+    "patch": 323
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 2048,
+   "mode": "F",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 292.3203125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9338,
+    "patch": 499.8333333333333
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 512,
+   "mode": "F",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 100.009765625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1330,
+    "patch": 436.75
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 2048,
+   "mode": "R",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 102.6875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1783,
+    "patch": 323.1666666666667
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 512,
+   "mode": "T",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 90.4765625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1783,
+    "patch": 322.1666666666667
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 384,
+   "mode": "TF",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 106.1796875,
+   "patch": 54,
+   "coverage": 18,
+   "size": 0,
+   "p": 0.75,
+   "sizes": {
+    "bootstrap": 2405,
+    "patch": 257.55555555555554,
+    "coverage": 583
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 384,
+   "mode": "TF",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 708.06640625,
+   "patch": 30,
+   "coverage": 42,
+   "size": 0,
+   "p": 0.4166666666666667,
+   "sizes": {
+    "bootstrap": 9338,
+    "patch": 589.8,
+    "coverage": 10850.57142857143
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 2048,
+   "mode": "TF",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 87.6875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1330,
+    "patch": 434.25
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 512,
+   "mode": "R",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 136.71875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 3563,
+    "patch": 214.16666666666666
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 512,
+   "mode": "R",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 120.142578125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 2405,
+    "patch": 365
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 2048,
+   "mode": "B",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 249.716796875,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 3563,
+    "patch": 40.239583333333336
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 2048,
+   "mode": "L",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 116.544921875,
+   "patch": 66,
+   "coverage": 6,
+   "size": 0,
+   "p": 0.9166666666666666,
+   "sizes": {
+    "bootstrap": 2405,
+    "patch": 221.27272727272728,
+    "coverage": 1333
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 384,
+   "mode": "T",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 90.4296875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1783,
+    "patch": 321.8333333333333
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 2048,
+   "mode": "F",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 116.087890625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 2405,
+    "patch": 307.4166666666667
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 384,
+   "mode": "R",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 136.736328125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 3563,
+    "patch": 214.41666666666666
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 512,
+   "mode": "T",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 298.548828125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9338,
+    "patch": 760.75
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 384,
+   "mode": "F",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 104.73828125,
+   "patch": 30,
+   "coverage": 42,
+   "size": 0,
+   "p": 0.4166666666666667,
+   "sizes": {
+    "bootstrap": 1330,
+    "patch": 292.8,
+    "coverage": 655.1428571428571
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 2048,
+   "mode": "TF",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 119.931640625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 3563,
+    "patch": 147.91666666666666
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 2048,
+   "mode": "B",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 266.990234375,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 2405,
+    "patch": 60
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 2048,
+   "mode": "TF",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 280.02734375,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9338,
+    "patch": 497.75
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 512,
+   "mode": "TF",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 89.498046875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1783,
+    "patch": 308.5833333333333
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 512,
+   "mode": "R",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 311.076171875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9338,
+    "patch": 766.8333333333334
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 2048,
+   "mode": "TF",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 89.486328125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1783,
+    "patch": 308.4166666666667
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 2048,
+   "mode": "T",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 298.537109375,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9338,
+    "patch": 760.9166666666666
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 512,
+   "mode": "B",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 249.529296875,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 3563,
+    "patch": 40.15625
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 512,
+   "mode": "TF",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 119.908203125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 3563,
+    "patch": 147.58333333333334
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 384,
+   "mode": "F",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 132.927734375,
+   "patch": 66,
+   "coverage": 6,
+   "size": 0,
+   "p": 0.9166666666666666,
+   "sizes": {
+    "bootstrap": 3563,
+    "patch": 139.54545454545453,
+    "coverage": 388
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 384,
+   "mode": "F",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 118.419921875,
+   "patch": 54,
+   "coverage": 18,
+   "size": 0,
+   "p": 0.75,
+   "sizes": {
+    "bootstrap": 2405,
+    "patch": 258.1111111111111,
+    "coverage": 588
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 512,
+   "mode": "T",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 124.5078125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 3563,
+    "patch": 213
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 2048,
+   "mode": "B",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 256.724609375,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1783,
+    "patch": 61.885416666666664
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 384,
+   "mode": "R",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 311.1171875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9338,
+    "patch": 767.0833333333334
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 512,
+   "mode": "L",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 138.59375,
+   "patch": 0,
+   "coverage": 72,
+   "size": 0,
+   "p": 0.0,
+   "sizes": {
+    "bootstrap": 3563,
+    "coverage": 240.33333333333334
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 2048,
+   "mode": "T",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 90.5,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1783,
+    "patch": 322.5
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 512,
+   "mode": "T",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 107.99609375,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 2405,
+    "patch": 364.4166666666667
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 384,
+   "mode": "T",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 298.583984375,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9338,
+    "patch": 761.25
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 384,
+   "mode": "TF",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 120.76953125,
+   "patch": 66,
+   "coverage": 6,
+   "size": 0,
+   "p": 0.9166666666666666,
+   "sizes": {
+    "bootstrap": 3563,
+    "patch": 139.1818181818182,
+    "coverage": 383
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 512,
+   "mode": "TF",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 280.044921875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9338,
+    "patch": 497.6666666666667
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 384,
+   "mode": "T",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 89.43359375,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1330,
+    "patch": 458.6666666666667
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 512,
+   "mode": "L",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 106.771484375,
+   "patch": 0,
+   "coverage": 72,
+   "size": 0,
+   "p": 0.0,
+   "sizes": {
+    "bootstrap": 1783,
+    "coverage": 381.0833333333333
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 512,
+   "mode": "F",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 101.779296875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1783,
+    "patch": 310.5833333333333
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 2048,
+   "mode": "T",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 124.501953125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 3563,
+    "patch": 212.91666666666666
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 384,
+   "mode": "T",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 107.94921875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 2405,
+    "patch": 363.75
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 2048,
+   "mode": "R",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 136.73046875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 3563,
+    "patch": 214.33333333333334
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 2048,
+   "mode": "T",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 89.439453125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1330,
+    "patch": 459.0833333333333
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 512,
+   "mode": "F",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 292.28515625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9338,
+    "patch": 499.6666666666667
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 512,
+   "mode": "B",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 281.943359375,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1330,
+    "patch": 77.84375
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 384,
+   "mode": "F",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 105.6875,
+   "patch": 24,
+   "coverage": 48,
+   "size": 0,
+   "p": 0.3333333333333333,
+   "sizes": {
+    "bootstrap": 1783,
+    "coverage": 474.625,
+    "patch": 148.75
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 384,
+   "mode": "TF",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 92.462890625,
+   "patch": 30,
+   "coverage": 42,
+   "size": 0,
+   "p": 0.4166666666666667,
+   "sizes": {
+    "bootstrap": 1330,
+    "patch": 293.2,
+    "coverage": 651.2857142857143
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 384,
+   "mode": "R",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 120.107421875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 2405,
+    "patch": 364.5
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 384,
+   "mode": "L",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 121.888671875,
+   "patch": 0,
+   "coverage": 72,
+   "size": 0,
+   "p": 0.0,
+   "sizes": {
+    "bootstrap": 2405,
+    "coverage": 389.75
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 512,
+   "mode": "T",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 89.421875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1330,
+    "patch": 458.8333333333333
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 2048,
+   "mode": "B",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 282.294921875,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1330,
+    "patch": 78
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 384,
+   "mode": "B",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 282.013671875,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1330,
+    "patch": 77.875
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 384,
+   "mode": "L",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 138.564453125,
+   "patch": 0,
+   "coverage": 72,
+   "size": 0,
+   "p": 0.0,
+   "sizes": {
+    "bootstrap": 3563,
+    "coverage": 240.25
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 384,
+   "mode": "L",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 107.392578125,
+   "patch": 0,
+   "coverage": 72,
+   "size": 0,
+   "p": 0.0,
+   "sizes": {
+    "bootstrap": 1330,
+    "coverage": 541.9166666666666
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 512,
+   "mode": "F",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 132.130859375,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 3563,
+    "patch": 148.91666666666666
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 2048,
+   "mode": "L",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 102.5703125,
+   "patch": 60,
+   "coverage": 12,
+   "size": 0,
+   "p": 0.8333333333333334,
+   "sizes": {
+    "bootstrap": 1783,
+    "patch": 250.1,
+    "coverage": 680.5
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 512,
+   "mode": "L",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 121.888671875,
+   "patch": 0,
+   "coverage": 72,
+   "size": 0,
+   "p": 0.0,
+   "sizes": {
+    "bootstrap": 2405,
+    "coverage": 389.75
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 2048,
+   "mode": "L",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 581.779296875,
+   "patch": 42,
+   "coverage": 30,
+   "size": 0,
+   "p": 0.5833333333333334,
+   "sizes": {
+    "bootstrap": 9338,
+    "coverage": 10810.8,
+    "patch": 184.57142857142858
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 384,
+   "mode": "F",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 720.716796875,
+   "patch": 30,
+   "coverage": 42,
+   "size": 0,
+   "p": 0.4166666666666667,
+   "sizes": {
+    "bootstrap": 9338,
+    "patch": 590,
+    "coverage": 10868.285714285714
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 2048,
+   "mode": "R",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 101.767578125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1330,
+    "patch": 461.6666666666667
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 512,
+   "mode": "B",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 267.224609375,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 2405,
+    "patch": 60.09375
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 2048,
+   "mode": "L",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 101.240234375,
+   "patch": 66,
+   "coverage": 6,
+   "size": 0,
+   "p": 0.9166666666666666,
+   "sizes": {
+    "bootstrap": 1330,
+    "patch": 284.45454545454544,
+    "coverage": 2322
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 512,
+   "mode": "B",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 256.982421875,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1783,
+    "patch": 62
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 512,
+   "mode": "TF",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 87.7109375,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1330,
+    "patch": 434.25
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 512,
+   "mode": "B",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 489.974609375,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9338,
+    "patch": 86.80208333333333
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 384,
+   "mode": "B",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 256.912109375,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1783,
+    "patch": 61.979166666666664
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 512,
+   "mode": "L",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 107.375,
+   "patch": 0,
+   "coverage": 72,
+   "size": 0,
+   "p": 0.0,
+   "sizes": {
+    "bootstrap": 1330,
+    "coverage": 541.6666666666666
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 384,
+   "mode": "R",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 101.7265625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1330,
+    "patch": 461.4166666666667
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 2048,
+   "mode": "T",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 107.966796875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 2405,
+    "patch": 364.3333333333333
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 512,
+   "mode": "F",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 116.12890625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 2405,
+    "patch": 308
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 512,
+   "mode": "L",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 992.94921875,
+   "patch": 0,
+   "coverage": 72,
+   "size": 0,
+   "p": 0.0,
+   "sizes": {
+    "bootstrap": 9338,
+    "coverage": 10452.083333333334
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 512,
+   "mode": "R",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 101.732421875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1330,
+    "patch": 461.5
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 384,
+   "mode": "L",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 992.990234375,
+   "patch": 0,
+   "coverage": 72,
+   "size": 0,
+   "p": 0.0,
+   "sizes": {
+    "bootstrap": 9338,
+    "coverage": 10452.666666666666
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 2048,
+   "mode": "B",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 490.068359375,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9338,
+    "patch": 86.84375
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 2048,
+   "mode": "R",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 120.142578125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 2405,
+    "patch": 365
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 2048,
+   "mode": "TF",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 103.912109375,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 2405,
+    "patch": 306.6666666666667
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 2048,
+   "mode": "F",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 132.125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 3563,
+    "patch": 148.83333333333334
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 512,
+   "mode": "TF",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 103.9296875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 2405,
+    "patch": 306.9166666666667
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 384,
+   "mode": "L",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 106.748046875,
+   "patch": 0,
+   "coverage": 72,
+   "size": 0,
+   "p": 0.0,
+   "sizes": {
+    "bootstrap": 1783,
+    "coverage": 381.0833333333333
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 384,
+   "mode": "B",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 490.373046875,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9338,
+    "patch": 86.97916666666667
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 2048,
+   "mode": "L",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 133.671875,
+   "patch": 60,
+   "coverage": 12,
+   "size": 0,
+   "p": 0.8333333333333334,
+   "sizes": {
+    "bootstrap": 3563,
+    "coverage": 365.5,
+    "patch": 131.9
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 384,
+   "mode": "B",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 267.083984375,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 2405,
+    "patch": 60.041666666666664
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 2048,
+   "mode": "F",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 100.009765625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1330,
+    "patch": 437.0833333333333
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 384,
+   "mode": "T",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 124.478515625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 3563,
+    "patch": 212.58333333333334
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 384,
+   "mode": "B",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 249.904296875,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 3563,
+    "patch": 40.322916666666664
+   },
+   "bootKiB": 83.5078125
+  }
+ ],
+ "nc": [
+  {
+   "budget": 2048,
+   "mode": "F",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 157.197265625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1783,
+    "patch": 518.8333333333334
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 2048,
+   "mode": "R",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 451.26171875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9338,
+    "patch": 2182.75
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 384,
+   "mode": "R",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 190.9765625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1783,
+    "patch": 999.25
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 384,
+   "mode": "TF",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 251.31640625,
+   "patch": 24,
+   "coverage": 48,
+   "size": 0,
+   "p": 0.3333333333333333,
+   "sizes": {
+    "bootstrap": 1783,
+    "coverage": 3644.125,
+    "patch": 361.75
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 512,
+   "mode": "R",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 191.017578125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1783,
+    "patch": 999.5
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 2048,
+   "mode": "F",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 352.595703125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9338,
+    "patch": 779.1666666666666
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 512,
+   "mode": "F",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 156.21875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1330,
+    "patch": 655.5833333333334
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 2048,
+   "mode": "R",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 191.03515625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1783,
+    "patch": 999.75
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 512,
+   "mode": "T",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 141.939453125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1783,
+    "patch": 994.4166666666666
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 384,
+   "mode": "TF",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 190.42578125,
+   "patch": 54,
+   "coverage": 18,
+   "size": 0,
+   "p": 0.75,
+   "sizes": {
+    "bootstrap": 2405,
+    "patch": 429.44444444444446,
+    "coverage": 4618.333333333333
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 384,
+   "mode": "TF",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 759.25390625,
+   "patch": 30,
+   "coverage": 42,
+   "size": 0,
+   "p": 0.4166666666666667,
+   "sizes": {
+    "bootstrap": 9338,
+    "patch": 758.2,
+    "coverage": 11896.714285714286
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 2048,
+   "mode": "TF",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 107.111328125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1330,
+    "patch": 650.0833333333334
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 512,
+   "mode": "R",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 247.150390625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 3563,
+    "patch": 1204.5
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 512,
+   "mode": "R",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 229.58984375,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 2405,
+    "patch": 1340.75
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 2048,
+   "mode": "B",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 550.044921875,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 3563,
+    "patch": 173.32291666666666
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 2048,
+   "mode": "L",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 184.66015625,
+   "patch": 66,
+   "coverage": 6,
+   "size": 0,
+   "p": 0.9166666666666666,
+   "sizes": {
+    "bootstrap": 2405,
+    "patch": 392.72727272727275,
+    "coverage": 4101
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 384,
+   "mode": "T",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 141.939453125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1783,
+    "patch": 994.4166666666666
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 2048,
+   "mode": "F",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 170.193359375,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 2405,
+    "patch": 496
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 384,
+   "mode": "R",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 247.162109375,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 3563,
+    "patch": 1204.6666666666667
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 512,
+   "mode": "T",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 402.201171875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9338,
+    "patch": 2177.5833333333335
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 384,
+   "mode": "F",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 283.77734375,
+   "patch": 30,
+   "coverage": 42,
+   "size": 0,
+   "p": 0.4166666666666667,
+   "sizes": {
+    "bootstrap": 1330,
+    "patch": 460.8,
+    "coverage": 3904.714285714286
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 2048,
+   "mode": "TF",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 137.69140625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 3563,
+    "patch": 340.6666666666667
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 2048,
+   "mode": "B",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 529.208984375,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 2405,
+    "patch": 176.125
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 2048,
+   "mode": "TF",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 303.51171875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9338,
+    "patch": 774
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 512,
+   "mode": "TF",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 108.1015625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1783,
+    "patch": 513.1666666666666
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 512,
+   "mode": "R",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 451.296875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9338,
+    "patch": 2182.9166666666665
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 2048,
+   "mode": "TF",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 108.119140625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1783,
+    "patch": 513.4166666666666
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 2048,
+   "mode": "T",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 402.189453125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9338,
+    "patch": 2177.4166666666665
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 512,
+   "mode": "B",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 549.740234375,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 3563,
+    "patch": 173.1875
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 512,
+   "mode": "TF",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 137.685546875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 3563,
+    "patch": 340.5833333333333
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 384,
+   "mode": "F",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 208.54296875,
+   "patch": 66,
+   "coverage": 6,
+   "size": 0,
+   "p": 0.9166666666666666,
+   "sizes": {
+    "bootstrap": 3563,
+    "patch": 333.90909090909093,
+    "coverage": 4196
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 384,
+   "mode": "F",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 239.533203125,
+   "patch": 54,
+   "coverage": 18,
+   "size": 0,
+   "p": 0.75,
+   "sizes": {
+    "bootstrap": 2405,
+    "patch": 435.44444444444446,
+    "coverage": 4623.666666666667
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 512,
+   "mode": "T",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 198.025390625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 3563,
+    "patch": 1199.0833333333333
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 2048,
+   "mode": "B",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 571.466796875,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1783,
+    "patch": 201.39583333333334
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 384,
+   "mode": "R",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 451.25,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9338,
+    "patch": 2182.5833333333335
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 512,
+   "mode": "L",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 460.560546875,
+   "patch": 0,
+   "coverage": 72,
+   "size": 0,
+   "p": 0.0,
+   "sizes": {
+    "bootstrap": 3563,
+    "coverage": 4240
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 2048,
+   "mode": "T",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 141.939453125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1783,
+    "patch": 994.75
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 512,
+   "mode": "T",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 180.48828125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 2405,
+    "patch": 1335.6666666666667
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 384,
+   "mode": "T",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 402.166015625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9338,
+    "patch": 2177.4166666666665
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 384,
+   "mode": "TF",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 159.39453125,
+   "patch": 66,
+   "coverage": 6,
+   "size": 0,
+   "p": 0.9166666666666666,
+   "sizes": {
+    "bootstrap": 3563,
+    "patch": 327.8181818181818,
+    "coverage": 4190
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 512,
+   "mode": "TF",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 303.458984375,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9338,
+    "patch": 773.5833333333334
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 384,
+   "mode": "T",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 135.39453125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1330,
+    "patch": 1052.6666666666667
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 512,
+   "mode": "L",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 387.48828125,
+   "patch": 0,
+   "coverage": 72,
+   "size": 0,
+   "p": 0.0,
+   "sizes": {
+    "bootstrap": 1783,
+    "coverage": 3794.0833333333335
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 512,
+   "mode": "F",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 157.173828125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1783,
+    "patch": 518.5
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 2048,
+   "mode": "T",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 198.04296875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 3563,
+    "patch": 1199
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 384,
+   "mode": "T",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 180.494140625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 2405,
+    "patch": 1335.4166666666667
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 2048,
+   "mode": "R",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 247.138671875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 3563,
+    "patch": 1204.3333333333333
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 2048,
+   "mode": "T",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 135.40625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1330,
+    "patch": 1052.5
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 512,
+   "mode": "F",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 352.61328125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9338,
+    "patch": 779.4166666666666
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 512,
+   "mode": "B",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 560.544921875,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1330,
+    "patch": 201.25
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 384,
+   "mode": "F",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 300.447265625,
+   "patch": 24,
+   "coverage": 48,
+   "size": 0,
+   "p": 0.3333333333333333,
+   "sizes": {
+    "bootstrap": 1783,
+    "coverage": 3649.5,
+    "patch": 368.5
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 384,
+   "mode": "TF",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 234.623046875,
+   "patch": 30,
+   "coverage": 42,
+   "size": 0,
+   "p": 0.4166666666666667,
+   "sizes": {
+    "bootstrap": 1330,
+    "patch": 455.4,
+    "coverage": 3898
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 384,
+   "mode": "R",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 229.607421875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 2405,
+    "patch": 1341
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 384,
+   "mode": "L",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 447.974609375,
+   "patch": 0,
+   "coverage": 72,
+   "size": 0,
+   "p": 0.0,
+   "sizes": {
+    "bootstrap": 2405,
+    "coverage": 4446.666666666667
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 512,
+   "mode": "T",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 135.4296875,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1330,
+    "patch": 1052.8333333333333
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 2048,
+   "mode": "B",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 561.177734375,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1330,
+    "patch": 201.53125
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 384,
+   "mode": "B",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 560.966796875,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1330,
+    "patch": 201.4375
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 384,
+   "mode": "L",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 460.607421875,
+   "patch": 0,
+   "coverage": 72,
+   "size": 0,
+   "p": 0.0,
+   "sizes": {
+    "bootstrap": 3563,
+    "coverage": 4240.333333333333
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 384,
+   "mode": "L",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 391.197265625,
+   "patch": 0,
+   "coverage": 72,
+   "size": 0,
+   "p": 0.0,
+   "sizes": {
+    "bootstrap": 1330,
+    "coverage": 3997.5
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 512,
+   "mode": "F",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 186.78125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 3563,
+    "patch": 346.25
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 2048,
+   "mode": "L",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 182.73828125,
+   "patch": 60,
+   "coverage": 12,
+   "size": 0,
+   "p": 0.8333333333333334,
+   "sizes": {
+    "bootstrap": 1783,
+    "patch": 424.2,
+    "coverage": 3171.5
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 512,
+   "mode": "L",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 447.951171875,
+   "patch": 0,
+   "coverage": 72,
+   "size": 0,
+   "p": 0.0,
+   "sizes": {
+    "bootstrap": 2405,
+    "coverage": 4446.666666666667
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 2048,
+   "mode": "L",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 658.173828125,
+   "patch": 42,
+   "coverage": 30,
+   "size": 0,
+   "p": 0.5833333333333334,
+   "sizes": {
+    "bootstrap": 9338,
+    "coverage": 11829.4,
+    "patch": 337
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 384,
+   "mode": "F",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 808.4375,
+   "patch": 30,
+   "coverage": 42,
+   "size": 0,
+   "p": 0.4166666666666667,
+   "sizes": {
+    "bootstrap": 9338,
+    "patch": 763.8,
+    "coverage": 11904.57142857143
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 2048,
+   "mode": "R",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 184.4609375,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1330,
+    "patch": 1057.5833333333333
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 512,
+   "mode": "B",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 529.560546875,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 2405,
+    "patch": 176.29166666666666
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 2048,
+   "mode": "L",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 169.173828125,
+   "patch": 66,
+   "coverage": 6,
+   "size": 0,
+   "p": 0.9166666666666666,
+   "sizes": {
+    "bootstrap": 1330,
+    "patch": 490.90909090909093,
+    "coverage": 4682
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 512,
+   "mode": "B",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 572.076171875,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1783,
+    "patch": 201.65625
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 512,
+   "mode": "TF",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 107.111328125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1330,
+    "patch": 650.0833333333334
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 512,
+   "mode": "B",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 839.123046875,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9338,
+    "patch": 241.64583333333334
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 384,
+   "mode": "B",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 571.724609375,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1783,
+    "patch": 201.51041666666666
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 512,
+   "mode": "L",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 391.185546875,
+   "patch": 0,
+   "coverage": 72,
+   "size": 0,
+   "p": 0.0,
+   "sizes": {
+    "bootstrap": 1330,
+    "coverage": 3997.6666666666665
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 384,
+   "mode": "R",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 184.47265625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1330,
+    "patch": 1057.75
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 2048,
+   "mode": "T",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 180.5,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 2405,
+    "patch": 1335.8333333333333
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 512,
+   "mode": "F",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 170.1640625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 2405,
+    "patch": 495.9166666666667
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 512,
+   "mode": "L",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 1106.123046875,
+   "patch": 0,
+   "coverage": 72,
+   "size": 0,
+   "p": 0.0,
+   "sizes": {
+    "bootstrap": 9338,
+    "coverage": 11496.333333333334
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 512,
+   "mode": "R",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 184.443359375,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1330,
+    "patch": 1057.3333333333333
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 384,
+   "mode": "L",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 1106.140625,
+   "patch": 0,
+   "coverage": 72,
+   "size": 0,
+   "p": 0.0,
+   "sizes": {
+    "bootstrap": 9338,
+    "coverage": 11496.583333333334
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 2048,
+   "mode": "B",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 838.115234375,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9338,
+    "patch": 241.20833333333334
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 2048,
+   "mode": "R",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 229.583984375,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 2405,
+    "patch": 1341
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 2048,
+   "mode": "TF",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 121.056640625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 2405,
+    "patch": 490.4166666666667
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 2048,
+   "mode": "F",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 186.787109375,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 3563,
+    "patch": 346
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 512,
+   "mode": "TF",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 121.0625,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 2405,
+    "patch": 490.5
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 384,
+   "mode": "L",
+   "seed": 1,
+   "trace": "DM sprint 2891",
+   "kib": 387.412109375,
+   "patch": 0,
+   "coverage": 72,
+   "size": 0,
+   "p": 0.0,
+   "sizes": {
+    "bootstrap": 1783,
+    "coverage": 3793
+   },
+   "bootKiB": 41.7890625
+  },
+  {
+   "budget": 384,
+   "mode": "B",
+   "seed": 2,
+   "trace": "TIMOB sprint 4673",
+   "kib": 838.560546875,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 9338,
+    "patch": 241.40625
+   },
+   "bootKiB": 218.859375
+  },
+  {
+   "budget": 2048,
+   "mode": "L",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 229.61328125,
+   "patch": 60,
+   "coverage": 12,
+   "size": 0,
+   "p": 0.8333333333333334,
+   "sizes": {
+    "bootstrap": 3563,
+    "coverage": 4110.5,
+    "patch": 324.4
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 384,
+   "mode": "B",
+   "seed": 5,
+   "trace": "MESOS sprint 323",
+   "kib": 529.513671875,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 2405,
+    "patch": 176.27083333333334
+   },
+   "bootKiB": 56.3671875
+  },
+  {
+   "budget": 2048,
+   "mode": "F",
+   "seed": 4,
+   "trace": "MULE sprint 4229",
+   "kib": 156.18359375,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 1330,
+    "patch": 655.4166666666666
+   },
+   "bootKiB": 31.171875
+  },
+  {
+   "budget": 384,
+   "mode": "T",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 198.03125,
+   "patch": 72,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 3563,
+    "patch": 1199.1666666666667
+   },
+   "bootKiB": 83.5078125
+  },
+  {
+   "budget": 384,
+   "mode": "B",
+   "seed": 3,
+   "trace": "MDL sprint 3933",
+   "kib": 549.646484375,
+   "patch": 2304,
+   "coverage": 0,
+   "size": 0,
+   "p": 1.0,
+   "sizes": {
+    "bootstrap": 3563,
+    "patch": 173.14583333333334
+   },
+   "bootKiB": 83.5078125
+  }
+ ]
+}

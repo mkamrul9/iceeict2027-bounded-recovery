@@ -1,0 +1,11 @@
+{
+  "study": "baseline-challenge-C",
+  "runs": 12,
+  "rawRecords": 288,
+  "measuredMutations": 288,
+  "measuredObservations": 1280,
+  "individuallyAccountedHttpExchanges": 960,
+  "sourceAndRawHashesVerified": true,
+  "allIndependentReconstructionsMatched": true,
+  "designSha256": "87976d968c5bb3716020351466e7881b571047d7ee6846367e52a671a2cfe77c"
+}

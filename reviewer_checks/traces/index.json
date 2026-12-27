@@ -1,0 +1,114 @@
+[
+  {
+    "name": "DM sprint 2891",
+    "file": "DM-2891.json",
+    "sha256": "e0a88a6fba29287a57949bc7fa2878fa643dfec829f5b1e02a6d6487ecb2a831",
+    "sprintStart": "2020-10-12 11:04:05",
+    "firstCommit": "2020-10-12 17:21:38",
+    "lastCommit": "2020-10-21 17:46:48",
+    "startRows": 10,
+    "boardBytes": 4132,
+    "commitsAvailable": 101,
+    "editors": 10,
+    "creations": 21,
+    "fields": {
+      "points": 7,
+      "status": 59,
+      "description": 6,
+      "title": 2,
+      "assignee": 1
+    },
+    "rowsEdited": 26,
+    "eligibleSprints": 133
+  },
+  {
+    "name": "TIMOB sprint 4673",
+    "file": "TIMOB-4673.json",
+    "sha256": "4ddb95395e01bcf072d374c00f1756b234c8dcc92201818fcbc0566467a0ab3d",
+    "sprintStart": "2020-09-14 19:01:00",
+    "firstCommit": "2020-09-15 15:57:18",
+    "lastCommit": "2020-09-24 14:42:06",
+    "startRows": 20,
+    "boardBytes": 38452,
+    "commitsAvailable": 97,
+    "editors": 9,
+    "creations": 8,
+    "fields": {
+      "description": 7,
+      "status": 53,
+      "assignee": 10,
+      "title": 2,
+      "priority": 9,
+      "points": 7
+    },
+    "rowsEdited": 17,
+    "eligibleSprints": 53
+  },
+  {
+    "name": "MDL sprint 3933",
+    "file": "MDL-3933.json",
+    "sha256": "f0205354808c0c70ee88beb014311e50a35bbcef95d7ce397e761506e1d5bba1",
+    "sprintStart": "2020-06-08 02:50:00",
+    "firstCommit": "2020-06-08 03:28:26",
+    "lastCommit": "2020-06-12 03:59:24",
+    "startRows": 15,
+    "boardBytes": 9903,
+    "commitsAvailable": 141,
+    "editors": 15,
+    "creations": 5,
+    "fields": {
+      "status": 70,
+      "description": 10,
+      "assignee": 6,
+      "priority": 3,
+      "title": 2
+    },
+    "rowsEdited": 10,
+    "eligibleSprints": 45
+  },
+  {
+    "name": "MULE sprint 4229",
+    "file": "MULE-4229.json",
+    "sha256": "69971a6d1ae56e9a6e21242573b30a8822aca65aa77ce5d10ff8749a04a5a1bd",
+    "sprintStart": "2018-01-18 17:26:34",
+    "firstCommit": "2018-01-18 19:51:50",
+    "lastCommit": "2018-02-04 12:58:11",
+    "startRows": 10,
+    "boardBytes": 4037,
+    "commitsAvailable": 102,
+    "editors": 7,
+    "creations": 26,
+    "fields": {
+      "points": 11,
+      "status": 53,
+      "title": 3,
+      "priority": 2,
+      "description": 1
+    },
+    "rowsEdited": 29,
+    "eligibleSprints": 40
+  },
+  {
+    "name": "MESOS sprint 323",
+    "file": "MESOS-323.json",
+    "sha256": "cd407c2017bcafebdbf1a1d383027c29dd90d133cb87cb674912541fb030f649",
+    "sprintStart": "2019-02-13 17:43:31",
+    "firstCommit": "2019-02-17 09:45:44",
+    "lastCommit": "2019-03-27 00:02:33",
+    "startRows": 6,
+    "boardBytes": 5296,
+    "commitsAvailable": 111,
+    "editors": 5,
+    "creations": 11,
+    "fields": {
+      "title": 4,
+      "status": 46,
+      "assignee": 13,
+      "points": 15,
+      "priority": 6,
+      "description": 1
+    },
+    "rowsEdited": 16,
+    "eligibleSprints": 36
+  }
+]

@@ -1,0 +1,2738 @@
+{
+  "verification": {
+    "study": "baseline-challenge-C",
+    "runs": 220,
+    "rawRecords": 21120,
+    "measuredMutations": 18480,
+    "measuredObservations": 812000,
+    "individuallyAccountedHttpExchanges": 499200,
+    "sourceAndRawHashesVerified": true,
+    "allIndependentReconstructionsMatched": true,
+    "designSha256": "35d087a93942f6e1c2017feb8d994e3cf53c137553288d9aca52f8338eb6dde2"
+  },
+  "modes": [
+    "DELTA_PUSH",
+    "ADAPTIVE_EXACT",
+    "PULL_DELTA",
+    "PULL_WRITE_THROUGH"
+  ],
+  "groups": [
+    {
+      "mode": "DELTA_PUSH",
+      "q": 0.1,
+      "rho": 0.01,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 57600,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 58000,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 2304,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 0.319509738095238,
+        "sd": 0.0844312815063227,
+        "ci95": 0.10483528256860837,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 0.52492,
+        "sd": 0.16684881479950647,
+        "ci95": 0.20717016647951497,
+        "n": 5
+      }
+    },
+    {
+      "mode": "ADAPTIVE_EXACT",
+      "q": 0.1,
+      "rho": 0.01,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 57600,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 58000,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 2304,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 0.2864596666666666,
+        "sd": 0.01687961158231376,
+        "ci95": 0.020958806005422305,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 0.44432,
+        "sd": 0.05911389007669855,
+        "ci95": 0.07339958910201147,
+        "n": 5
+      }
+    },
+    {
+      "mode": "PULL_DELTA",
+      "q": 0.1,
+      "rho": 0.01,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 11560,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 14484,
+        "sd": 5.477225575051661,
+        "ci95": 6.80087380658257,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 2724,
+        "sd": 5.477225575051661,
+        "ci95": 6.80087380658257,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 10,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 2304,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 2.777268238095239,
+        "sd": 0.18560306954279068,
+        "ci95": 0.2304566494073932,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 3.8562,
+        "sd": 0.47367033367100353,
+        "ci95": 0.5881394003364504,
+        "n": 5
+      }
+    },
+    {
+      "mode": "PULL_WRITE_THROUGH",
+      "q": 0.1,
+      "rho": 0.01,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 517710,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 520544,
+        "sd": 5.477225575051661,
+        "ci95": 6.80087380658257,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 2634,
+        "sd": 5.477225575051661,
+        "ci95": 6.80087380658257,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 10,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 2304,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 4.014461261904761,
+        "sd": 0.1563310959805391,
+        "ci95": 0.19411069367877296,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 5.7166,
+        "sd": 0.2358897729873002,
+        "ci95": 0.29289583866279,
+        "n": 5
+      }
+    },
+    {
+      "mode": "DELTA_PUSH",
+      "q": 0.1,
+      "rho": 0.25,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 1286400,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 1286800,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 51456,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 0.47999152380952376,
+        "sd": 0.13081144071532688,
+        "ci95": 0.16242385648938776,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 0.74636,
+        "sd": 0.19800474236744936,
+        "ci95": 0.24585536007127387,
+        "n": 5
+      }
+    },
+    {
+      "mode": "ADAPTIVE_EXACT",
+      "q": 0.1,
+      "rho": 0.25,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 517710,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 520542,
+        "sd": 4.47213595499958,
+        "ci95": 5.5528902103955975,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 2632,
+        "sd": 4.47213595499958,
+        "ci95": 5.5528902103955975,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 10,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 1,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 51456,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 12.623493714285706,
+        "sd": 0.7883794432114142,
+        "ci95": 0.9789023715595437,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 20.13728,
+        "sd": 4.368247434841575,
+        "ci95": 5.423895575088737,
+        "n": 5
+      }
+    },
+    {
+      "mode": "PULL_DELTA",
+      "q": 0.1,
+      "rho": 0.25,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 134440,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 137384,
+        "sd": 5.477225575051661,
+        "ci95": 6.80087380658257,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 2744,
+        "sd": 5.477225575051661,
+        "ci95": 6.80087380658257,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 10,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 51456,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 3.358913595238096,
+        "sd": 0.4711144599222585,
+        "ci95": 0.5849658639186796,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 4.66646,
+        "sd": 0.8891630182368134,
+        "ci95": 1.1040417082788503,
+        "n": 5
+      }
+    },
+    {
+      "mode": "PULL_WRITE_THROUGH",
+      "q": 0.1,
+      "rho": 0.25,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 517710,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 520540,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 2630,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 10,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 51456,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 4.180341142857143,
+        "sd": 0.22885363876739973,
+        "ci95": 0.28415932411541006,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 6.0085,
+        "sd": 0.4547963665202263,
+        "ci95": 0.5647042748220499,
+        "n": 5
+      }
+    },
+    {
+      "mode": "DELTA_PUSH",
+      "q": 0.1,
+      "rho": 0.9,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 4614400,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 4614800,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 184576,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 0.747973285714286,
+        "sd": 0.058389330372878134,
+        "ci95": 0.07249992940322848,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 1.1400400000000002,
+        "sd": 0.10510950480332402,
+        "ci95": 0.1305106879833133,
+        "n": 5
+      }
+    },
+    {
+      "mode": "ADAPTIVE_EXACT",
+      "q": 0.1,
+      "rho": 0.9,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 517710,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 520542,
+        "sd": 4.47213595499958,
+        "ci95": 5.5528902103955975,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 2632,
+        "sd": 4.47213595499958,
+        "ci95": 5.5528902103955975,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 10,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 1,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 184576,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 12.572719642857138,
+        "sd": 0.5880011186172073,
+        "ci95": 0.7300998198905287,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 16.76906,
+        "sd": 2.9429704505822007,
+        "ci95": 3.654180456265436,
+        "n": 5
+      }
+    },
+    {
+      "mode": "PULL_DELTA",
+      "q": 0.1,
+      "rho": 0.9,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 467240,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 470184,
+        "sd": 5.477225575051661,
+        "ci95": 6.80087380658257,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 2744,
+        "sd": 5.477225575051661,
+        "ci95": 6.80087380658257,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 10,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 184576,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 4.058058333333333,
+        "sd": 0.1902017331455756,
+        "ci95": 0.23616664444282123,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 5.67684,
+        "sd": 0.27125571514716507,
+        "ci95": 0.33680845580525093,
+        "n": 5
+      }
+    },
+    {
+      "mode": "PULL_WRITE_THROUGH",
+      "q": 0.1,
+      "rho": 0.9,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 517710,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 520542,
+        "sd": 4.47213595499958,
+        "ci95": 5.5528902103955975,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 2632,
+        "sd": 4.47213595499958,
+        "ci95": 5.5528902103955975,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 10,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 184576,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 4.299286523809522,
+        "sd": 0.3659346782167274,
+        "ci95": 0.4543679156359905,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 6.26472,
+        "sd": 0.946268998224078,
+        "ci95": 1.1749481477111814,
+        "n": 5
+      }
+    },
+    {
+      "mode": "DELTA_PUSH",
+      "q": 0.5,
+      "rho": 0.01,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 57600,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 58000,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 2304,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 0.7399434904761897,
+        "sd": 0.07360735995112895,
+        "ci95": 0.09139560885414257,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 1.34478,
+        "sd": 0.18264241566514614,
+        "ci95": 0.2267805120763796,
+        "n": 5
+      }
+    },
+    {
+      "mode": "ADAPTIVE_EXACT",
+      "q": 0.5,
+      "rho": 0.01,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 57600,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 58000,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 2304,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 0.7087785904761899,
+        "sd": 0.0496161752524438,
+        "ci95": 0.06160661853952814,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 1.29688,
+        "sd": 0.17338049774989114,
+        "ci95": 0.21528032204668898,
+        "n": 5
+      }
+    },
+    {
+      "mode": "PULL_DELTA",
+      "q": 0.5,
+      "rho": 0.01,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 35000,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 48830,
+        "sd": 27.386127875258307,
+        "ci95": 34.00436903291285,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 13630,
+        "sd": 27.386127875258307,
+        "ci95": 34.00436903291285,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 50,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 2304,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 6.13108995238095,
+        "sd": 1.4594618865977396,
+        "ci95": 1.8121612813389614,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 8.57816,
+        "sd": 2.386806526092972,
+        "ci95": 2.963611734127442,
+        "n": 5
+      }
+    },
+    {
+      "mode": "PULL_WRITE_THROUGH",
+      "q": 0.5,
+      "rho": 0.01,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 2565750,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 2579100,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 13150,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 50,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 2304,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 11.05590695714286,
+        "sd": 1.0559716036419653,
+        "ci95": 1.3111619233677254,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 18.38944,
+        "sd": 2.1189710104199158,
+        "ci95": 2.6310500168758675,
+        "n": 5
+      }
+    },
+    {
+      "mode": "DELTA_PUSH",
+      "q": 0.5,
+      "rho": 0.25,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 1286400,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 1286800,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 51456,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 1.1676318666666663,
+        "sd": 0.1074067686578178,
+        "ci95": 0.13336311780581303,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 2.1302600000000003,
+        "sd": 0.29485802176640885,
+        "ci95": 0.36611459020893244,
+        "n": 5
+      }
+    },
+    {
+      "mode": "ADAPTIVE_EXACT",
+      "q": 0.5,
+      "rho": 0.25,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 1286400,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 1286800,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 51456,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 0.9963241857142862,
+        "sd": 0.024735296680842702,
+        "ci95": 0.030712927373491506,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 1.64724,
+        "sd": 0.034370016002323894,
+        "ci95": 0.04267601148777292,
+        "n": 5
+      }
+    },
+    {
+      "mode": "PULL_DELTA",
+      "q": 0.5,
+      "rho": 0.25,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 649400,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 663320,
+        "sd": 27.386127875258307,
+        "ci95": 34.00436903291285,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 13720,
+        "sd": 27.386127875258307,
+        "ci95": 34.00436903291285,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 50,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 51456,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 7.204605447619047,
+        "sd": 1.4013421295995119,
+        "ci95": 1.7399960714899105,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 10.86748,
+        "sd": 2.511717072442675,
+        "ci95": 3.118708662525831,
+        "n": 5
+      }
+    },
+    {
+      "mode": "PULL_WRITE_THROUGH",
+      "q": 0.5,
+      "rho": 0.25,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 2565750,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 2579120,
+        "sd": 27.386127875258307,
+        "ci95": 34.00436903291285,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 13170,
+        "sd": 27.386127875258307,
+        "ci95": 34.00436903291285,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 50,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 51456,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 10.844825109523816,
+        "sd": 0.8045600538217258,
+        "ci95": 0.9989932532233217,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 17.92688,
+        "sd": 1.7410337294262856,
+        "ci95": 2.161778901487056,
+        "n": 5
+      }
+    },
+    {
+      "mode": "DELTA_PUSH",
+      "q": 0.5,
+      "rho": 0.9,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 4614400,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 4614800,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 184576,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 1.9895593333333332,
+        "sd": 0.17893606687429578,
+        "ci95": 0.22217847221799464,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 3.5124799999999996,
+        "sd": 0.47464628092928307,
+        "ci95": 0.5893511989112017,
+        "n": 5
+      }
+    },
+    {
+      "mode": "ADAPTIVE_EXACT",
+      "q": 0.5,
+      "rho": 0.9,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 2565750,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 2579120,
+        "sd": 27.386127875258307,
+        "ci95": 34.00436903291285,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 13170,
+        "sd": 27.386127875258307,
+        "ci95": 34.00436903291285,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 50,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 1,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 184576,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 19.82652402380955,
+        "sd": 0.4937944833572796,
+        "ci95": 0.613126832496363,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 30.22784,
+        "sd": 2.796156627944865,
+        "ci95": 3.4718870182579824,
+        "n": 5
+      }
+    },
+    {
+      "mode": "PULL_DELTA",
+      "q": 0.5,
+      "rho": 0.9,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 2313400,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 2327300,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 13700,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 50,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 184576,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 10.105535985714276,
+        "sd": 0.26755636318573855,
+        "ci95": 0.33221510365806317,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 16.2889,
+        "sd": 0.4547589251460612,
+        "ci95": 0.5646577852157058,
+        "n": 5
+      }
+    },
+    {
+      "mode": "PULL_WRITE_THROUGH",
+      "q": 0.5,
+      "rho": 0.9,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 2565750,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 2579110,
+        "sd": 22.360679774997898,
+        "ci95": 27.764451051977986,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 13160,
+        "sd": 22.360679774997898,
+        "ci95": 27.764451051977986,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 50,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 184576,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 10.737627628571431,
+        "sd": 0.4425980912493143,
+        "ci95": 0.5495581155779791,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 17.57308,
+        "sd": 1.1651999107449333,
+        "ci95": 1.4467867798822258,
+        "n": 5
+      }
+    },
+    {
+      "mode": "DELTA_PUSH",
+      "q": 1,
+      "rho": 0.01,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 57600,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 58000,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 2304,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 1.2112019142857124,
+        "sd": 0.06712815818254003,
+        "ci95": 0.08335061728098754,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 2.15378,
+        "sd": 0.2758699820567654,
+        "ci95": 0.3425378249050046,
+        "n": 5
+      }
+    },
+    {
+      "mode": "ADAPTIVE_EXACT",
+      "q": 1,
+      "rho": 0.01,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 57600,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 58000,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 2304,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 1.190157488095238,
+        "sd": 0.02758926816205208,
+        "ci95": 0.034256601013609465,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 2.05594,
+        "sd": 0.06001906363814752,
+        "ci95": 0.07452351052538854,
+        "n": 5
+      }
+    },
+    {
+      "mode": "PULL_DELTA",
+      "q": 1,
+      "rho": 0.01,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 64300,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 91720,
+        "sd": 44.721359549995796,
+        "ci95": 55.52890210395597,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 27220,
+        "sd": 44.721359549995796,
+        "ci95": 55.52890210395597,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 100,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 2304,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 9.097467369047617,
+        "sd": 0.5443903738625288,
+        "ci95": 0.6759499281937906,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 12.38546,
+        "sd": 2.1512517897726435,
+        "ci95": 2.671131898432109,
+        "n": 5
+      }
+    },
+    {
+      "mode": "PULL_WRITE_THROUGH",
+      "q": 1,
+      "rho": 0.01,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 5125800,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 5152320,
+        "sd": 44.721359549995796,
+        "ci95": 55.52890210395597,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 26320,
+        "sd": 44.721359549995796,
+        "ci95": 55.52890210395597,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 100,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 2304,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 19.223204290476186,
+        "sd": 1.9255529197843178,
+        "ci95": 2.3908897371323325,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 33.06382,
+        "sd": 4.568219892036723,
+        "ci95": 5.672194175820295,
+        "n": 5
+      }
+    },
+    {
+      "mode": "DELTA_PUSH",
+      "q": 1,
+      "rho": 0.25,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 1286400,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 1286800,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 51456,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 1.7317959523809505,
+        "sd": 0.09759471252042408,
+        "ci95": 0.12117984095165694,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 3.02824,
+        "sd": 0.3100981344671393,
+        "ci95": 0.3850376894779974,
+        "n": 5
+      }
+    },
+    {
+      "mode": "ADAPTIVE_EXACT",
+      "q": 1,
+      "rho": 0.25,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 1286400,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 1286800,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 51456,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 1.7158972047619045,
+        "sd": 0.04765275719313611,
+        "ci95": 0.059168713021862676,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 3.0755,
+        "sd": 0.21926170436261774,
+        "ci95": 0.27224936449186016,
+        "n": 5
+      }
+    },
+    {
+      "mode": "PULL_DELTA",
+      "q": 1,
+      "rho": 0.25,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 1293100,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 1320740,
+        "sd": 54.772255750516614,
+        "ci95": 68.0087380658257,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 27440,
+        "sd": 54.772255750516614,
+        "ci95": 68.0087380658257,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 100,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 51456,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 11.2457782452381,
+        "sd": 0.4588571877197086,
+        "ci95": 0.5697464503085897,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 16.7192,
+        "sd": 0.8322646724450092,
+        "ci95": 1.0333930807518181,
+        "n": 5
+      }
+    },
+    {
+      "mode": "PULL_WRITE_THROUGH",
+      "q": 1,
+      "rho": 0.25,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 5125800,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 5152360,
+        "sd": 54.772255750516614,
+        "ci95": 68.0087380658257,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 26360,
+        "sd": 54.772255750516614,
+        "ci95": 68.0087380658257,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 100,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 51456,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 19.24488839285715,
+        "sd": 1.5272501496194202,
+        "ci95": 1.8963315270337497,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 33.2677,
+        "sd": 3.909302286214254,
+        "ci95": 4.854039906887916,
+        "n": 5
+      }
+    },
+    {
+      "mode": "DELTA_PUSH",
+      "q": 1,
+      "rho": 0.9,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 4614400,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 4614800,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 184576,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 3.5814452785714237,
+        "sd": 0.18458751513974145,
+        "ci95": 0.22919567206690966,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 6.78032,
+        "sd": 0.5773946890992331,
+        "ci95": 0.7169301982085745,
+        "n": 5
+      }
+    },
+    {
+      "mode": "ADAPTIVE_EXACT",
+      "q": 1,
+      "rho": 0.9,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 4614400,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 4614800,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 184576,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 3.489329388095237,
+        "sd": 0.06319965362618535,
+        "ci95": 0.07847273460658247,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 6.48414,
+        "sd": 0.14847856074194699,
+        "ci95": 0.1843604833783867,
+        "n": 5
+      }
+    },
+    {
+      "mode": "PULL_DELTA",
+      "q": 1,
+      "rho": 0.9,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 4621100,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 4648740,
+        "sd": 54.772255750516614,
+        "ci95": 68.0087380658257,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 27440,
+        "sd": 54.772255750516614,
+        "ci95": 68.0087380658257,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 100,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 184576,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 18.449673733333334,
+        "sd": 1.965816843447485,
+        "ci95": 2.440884001571312,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 31.52082,
+        "sd": 5.011879538855658,
+        "ci95": 6.223070386731166,
+        "n": 5
+      }
+    },
+    {
+      "mode": "PULL_WRITE_THROUGH",
+      "q": 1,
+      "rho": 0.9,
+      "gap": 1,
+      "applicationPayloadBytes": {
+        "mean": 5125800,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 5152320,
+        "sd": 44.721359549995796,
+        "ci95": 55.52890210395597,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 26320,
+        "sd": 44.721359549995796,
+        "ci95": 55.52890210395597,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 100,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 184576,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 18.24481871190479,
+        "sd": 0.38683769004644686,
+        "ci95": 0.4803224328789806,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 30.80114,
+        "sd": 0.5542739512190701,
+        "ci95": 0.6882220103708699,
+        "n": 5
+      }
+    },
+    {
+      "mode": "DELTA_PUSH",
+      "q": 0.1,
+      "rho": 0.25,
+      "gap": 4,
+      "applicationPayloadBytes": {
+        "mean": 1286400,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 1286800,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 51456,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 0.376784,
+        "sd": 0.0376589799146049,
+        "ci95": 0.04675979956904366,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 0.54936,
+        "sd": 0.04560014254363687,
+        "ci95": 0.05662005530939382,
+        "n": 5
+      }
+    },
+    {
+      "mode": "ADAPTIVE_EXACT",
+      "q": 0.1,
+      "rho": 0.25,
+      "gap": 4,
+      "applicationPayloadBytes": {
+        "mean": 133702.5,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 134561.0,
+        "sd": 1.3693063937629153,
+        "ci95": 1.7002184516456424,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 658.5,
+        "sd": 1.3693063937629153,
+        "ci95": 1.7002184516456424,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 2.5,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0.25,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 51456,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 17.29616771428572,
+        "sd": 0.6494926542836438,
+        "ci95": 0.8064516459218058,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 20.54798,
+        "sd": 1.091355563966208,
+        "ci95": 1.3550969130162083,
+        "n": 5
+      }
+    },
+    {
+      "mode": "PULL_DELTA",
+      "q": 0.1,
+      "rho": 0.25,
+      "gap": 4,
+      "applicationPayloadBytes": {
+        "mean": 37885,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 38771.0,
+        "sd": 1.3693063937629153,
+        "ci95": 1.7002184516456424,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 686.0,
+        "sd": 1.3693063937629153,
+        "ci95": 1.7002184516456424,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 2.5,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 51456,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 3.1327530476190475,
+        "sd": 0.26506219489219096,
+        "ci95": 0.32911818468250376,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 4.13776,
+        "sd": 0.12617798143891826,
+        "ci95": 0.15667065691872786,
+        "n": 5
+      }
+    },
+    {
+      "mode": "PULL_WRITE_THROUGH",
+      "q": 0.1,
+      "rho": 0.25,
+      "gap": 4,
+      "applicationPayloadBytes": {
+        "mean": 133702.5,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 134561.0,
+        "sd": 1.3693063937629153,
+        "ci95": 1.7002184516456424,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 658.5,
+        "sd": 1.3693063937629153,
+        "ci95": 1.7002184516456424,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 2.5,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 51456,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 3.857741523809523,
+        "sd": 0.29238550351436843,
+        "ci95": 0.3630445533104721,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 5.56982,
+        "sd": 0.36586797072167976,
+        "ci95": 0.4542850873409795,
+        "n": 5
+      }
+    },
+    {
+      "mode": "DELTA_PUSH",
+      "q": 0.1,
+      "rho": 0.25,
+      "gap": 12,
+      "applicationPayloadBytes": {
+        "mean": 1286400,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 1286800,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 51456,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 0.4658911428571428,
+        "sd": 0.10098493649741898,
+        "ci95": 0.12538936000973872,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 0.83046,
+        "sd": 0.2917846517553656,
+        "ci95": 0.3622984973130609,
+        "n": 5
+      }
+    },
+    {
+      "mode": "ADAPTIVE_EXACT",
+      "q": 0.1,
+      "rho": 0.25,
+      "gap": 12,
+      "applicationPayloadBytes": {
+        "mean": 48367.5,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 48786.83333333333,
+        "sd": 0.3726779962510496,
+        "ci95": 0.4627408508676465,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 219.33333333333331,
+        "sd": 0.37267799624996917,
+        "ci95": 0.462740850866305,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 0.8333333333333334,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0.08333333333333333,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 51456,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 13.90081457142857,
+        "sd": 2.259878301257007,
+        "ci95": 2.8060095269927112,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 19.95374,
+        "sd": 5.060411282988765,
+        "ci95": 6.283330506191281,
+        "n": 5
+      }
+    },
+    {
+      "mode": "PULL_DELTA",
+      "q": 0.1,
+      "rho": 0.25,
+      "gap": 12,
+      "applicationPayloadBytes": {
+        "mean": 48367.5,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 48796.0,
+        "sd": 0.3726779962477957,
+        "ci95": 0.46274085086360633,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 228.5,
+        "sd": 0.37267799624995646,
+        "ci95": 0.46274085086628924,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 0.8333333333333334,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 51456,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 3.902688571428571,
+        "sd": 0.17965332444370016,
+        "ci95": 0.2230690651193632,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 5.71774,
+        "sd": 0.30814024891273145,
+        "ci95": 0.38260665347248596,
+        "n": 5
+      }
+    },
+    {
+      "mode": "PULL_WRITE_THROUGH",
+      "q": 0.1,
+      "rho": 0.25,
+      "gap": 12,
+      "applicationPayloadBytes": {
+        "mean": 48367.5,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "protocolBytes": {
+        "mean": 48787.333333333336,
+        "sd": 0.3726779962510496,
+        "ci95": 0.4627408508676465,
+        "n": 5
+      },
+      "httpHeaderBytes": {
+        "mean": 219.83333333333334,
+        "sd": 0.37267799624996917,
+        "ci95": 0.462740850866305,
+        "n": 5
+      },
+      "deltaResponses": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "snapshotResponses": {
+        "mean": 0.8333333333333334,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "originReads": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "historyPeakBytes": {
+        "mean": 51456,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latencyMeanMs": {
+        "mean": 3.981815142857143,
+        "sd": 0.2698079518438317,
+        "ci95": 0.33501082023358136,
+        "n": 5
+      },
+      "latencyP95Ms": {
+        "mean": 6.03724,
+        "sd": 0.6404828163190642,
+        "ci95": 0.7952644544915378,
+        "n": 5
+      }
+    }
+  ],
+  "independentMeanChecks": 880,
+  "staticComparisons": [
+    {
+      "q": 0.1,
+      "rho": 0.01,
+      "deltaPullPayload": 11560,
+      "selectorPayload": 57600,
+      "deltaPullProtocol": 14484,
+      "selectorProtocol": 58000
+    },
+    {
+      "q": 0.1,
+      "rho": 0.25,
+      "deltaPullPayload": 134440,
+      "selectorPayload": 517710,
+      "deltaPullProtocol": 137384,
+      "selectorProtocol": 520542
+    },
+    {
+      "q": 0.1,
+      "rho": 0.9,
+      "deltaPullPayload": 467240,
+      "selectorPayload": 517710,
+      "deltaPullProtocol": 470184,
+      "selectorProtocol": 520542
+    },
+    {
+      "q": 0.5,
+      "rho": 0.01,
+      "deltaPullPayload": 35000,
+      "selectorPayload": 57600,
+      "deltaPullProtocol": 48830,
+      "selectorProtocol": 58000
+    },
+    {
+      "q": 0.5,
+      "rho": 0.25,
+      "deltaPullPayload": 649400,
+      "selectorPayload": 1286400,
+      "deltaPullProtocol": 663320,
+      "selectorProtocol": 1286800
+    },
+    {
+      "q": 0.5,
+      "rho": 0.9,
+      "deltaPullPayload": 2313400,
+      "selectorPayload": 2565750,
+      "deltaPullProtocol": 2327300,
+      "selectorProtocol": 2579120
+    },
+    {
+      "q": 1,
+      "rho": 0.01,
+      "deltaPullPayload": 64300,
+      "selectorPayload": 57600,
+      "deltaPullProtocol": 91720,
+      "selectorProtocol": 58000
+    },
+    {
+      "q": 1,
+      "rho": 0.25,
+      "deltaPullPayload": 1293100,
+      "selectorPayload": 1286400,
+      "deltaPullProtocol": 1320740,
+      "selectorProtocol": 1286800
+    },
+    {
+      "q": 1,
+      "rho": 0.9,
+      "deltaPullPayload": 4621100,
+      "selectorPayload": 4614400,
+      "deltaPullProtocol": 4648740,
+      "selectorProtocol": 4614800
+    }
+  ],
+  "staticProtocolWinsVsSelector": 6,
+  "staticPayloadWinsVsSelector": 6
+}

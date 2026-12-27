@@ -1,0 +1,13 @@
+# Adaptive extension design, frozen before main execution
+
+This extension follows the completed first study and the user's request for a proposed method and mathematical analysis. It is a separate dataset and does not replace or edit the first study's results. It is not an externally preregistered study.
+
+Candidate method: measure the encoded delta and invalidation sizes, obtain an active-client estimate, and choose the smaller estimated application-payload cost between delta broadcast and coalesced full-snapshot pull. This is a concrete policy specification, not a claim that adaptive push/pull is globally novel. Existing adaptive push/pull and lease literature must be acknowledged.
+
+For N subscribed clients, actual active count a, estimated count a_hat, snapshot bytes S, delta bytes D and hint bytes I, compare N*D with N*I+a_hat*S. Under a common installed base and fixed membership during the version, exact a makes this the minimum-cost choice of these two actions. With erroneous a_hat, its one-step excess over the same conditional two-action oracle is at most S*abs(a-a_hat). This is an application-payload bound, not a latency, total-wire, or offline-optimality bound. Switching, presence discovery, reactivation and recovery costs are excluded and must not be claimed free in production.
+
+Matrix: 100 clients, 50 KiB state, active fractions 0.1/0.5/1, variable text-field fractions 0.01/0.25/0.9 of the target snapshot size, four modes (always delta, always coalesced pull, exact-estimate selector, noisy-estimate selector), five fresh-process repetitions. Total 180 trials; ten warmup and eighty measured mutations per trial. Loading includes a 5 ms injected timer as in the first study.
+
+The changed field is a synthetic fixed-length text blob, replacing the first study's small task-title edit. Its size is varied deliberately to create both delta-favorable and snapshot-favorable cases. Actual message lengths, not nominal fractions, determine the selector. Active membership is constant within a trial; therefore active clients share the current base. Activity estimates are supplied as experimental inputs: exact or alternating plus/minus 20 clients, clipped to [0,N]. No real presence estimator or online-learning method is claimed.
+
+Primary outcomes: actual application bytes per mutation, selected action, excess payload over the exact per-version two-action oracle, and compliance with the stated sensitivity bound. Preserve all raw observations and all trial failures; no outlier deletion or selective rerunning. Latency remains recorded but is secondary; the selector does not optimize latency. Source hashes and the fixed shuffled order are saved before measurement. Five repetitions per configuration are the replication unit.

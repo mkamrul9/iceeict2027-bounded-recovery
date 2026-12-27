@@ -1,0 +1,14 @@
+{
+  "runs": 180,
+  "rawRecords": 16200,
+  "measurementMutations": 14400,
+  "measurementClientObservations": 768000,
+  "adaptiveBoundChecks": 8100,
+  "exactOracleChecks": 4050,
+  "maxPerMutationRegretBytes": 768700,
+  "maxRegretFractionOfBound": 0.8986347922892131,
+  "measurementMaxRegretBytes": 768690,
+  "measurementMaxRegretFractionOfBound": 0.8986347922892131,
+  "sourceAndRawHashesVerified": true,
+  "allStateAndByteReconstructionsMatched": true
+}
