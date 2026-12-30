@@ -10,6 +10,8 @@ Code, configurations, raw traces, and checks for ICEEICT 2027 paper 2427 by Md. 
 | `stage_D_bounded_recovery` | III, IV-B, IV-C, V-B to V-D | 390 |
 | `reviewer_checks` | V-E (added after peer review) | 90 per group, five groups |
 
+The paper and its submission files are in `camera_ready_submission`.
+
 ## Raw data
 
 The raw traces are attached to the release as zip files. Unpack each one inside the folder it is named after, so that, for example, `stage_D_bounded_recovery/data/main` exists. Smoke runs and the superseded offered-load runs are included; `AMENDMENT.md` explains which runs the paper uses.
